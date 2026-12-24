@@ -1,0 +1,247 @@
+{
+  "lecturers": [
+    {
+      "id": "6a68d3723893edc0fc738ca5",
+      "name": "Prof. Bernard",
+      "phone": "0700000001",
+      "email": "bernard@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738ca6",
+      "name": "Rev. John Kamau",
+      "phone": "0700000002",
+      "email": "john@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 6,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a68d3723893edc0fc738ca7",
+      "name": "Rev. Peter Mwangi",
+      "phone": "0700000003",
+      "email": "peter@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 2,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a68d3723893edc0fc738ca8",
+      "name": "Rev. Grace Wanjiku",
+      "phone": "0700000004",
+      "email": "grace@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 2,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738ca9",
+      "name": "Rev. Samuel Kiptoo",
+      "phone": "0700000005",
+      "email": "samuel@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 3,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a68d3723893edc0fc738caa",
+      "name": "Rev. David Kimani",
+      "phone": "0700000006",
+      "email": "david.kimani@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cab",
+      "name": "Rev. Joseph Kariuki",
+      "phone": "0700000007",
+      "email": "joseph.kariuki@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cac",
+      "name": "Rev. john mungai",
+      "phone": "0724448187",
+      "email": "daniel.mwangii@npbc.co.ke",
+      "exactSeedMatch": false,
+      "schedules": 9,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cad",
+      "name": "Rev. James Njoroge",
+      "phone": "0700000009",
+      "email": "james.njoroge@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 9,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a68d3723893edc0fc738cae",
+      "name": "Rev. Peter Kariuki",
+      "phone": "0700000010",
+      "email": "peter.kariuki@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738caf",
+      "name": "Rev. Moses Maina",
+      "phone": "0700000011",
+      "email": "moses.maina@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb0",
+      "name": "Rev. Stephen Karanja",
+      "phone": "0700000012",
+      "email": "stephen.karanja@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb1",
+      "name": "Rev. Isaac Mutua",
+      "phone": "0700000013",
+      "email": "isaac.mutua@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb2",
+      "name": "Rev. Andrew Omondi",
+      "phone": "0700000014",
+      "email": "andrew.omondi@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb3",
+      "name": "Rev. Paul Otieno",
+      "phone": "0700000015",
+      "email": "paul.otieno@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 7,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb4",
+      "name": "Rev. Charles Kiprono",
+      "phone": "0700000016",
+      "email": "charles.kiprono@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 2,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb5",
+      "name": "Rev. Michael Waweru",
+      "phone": "0707022356",
+      "email": "michael.waweru@npbc.co.ke",
+      "exactSeedMatch": false,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb6",
+      "name": "Rev. George Muriithi",
+      "phone": "0700000018",
+      "email": "george.muriithi@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 1,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb7",
+      "name": "Rev. Francis Njuguna",
+      "phone": "0700000019",
+      "email": "francis.njuguna@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a68d3723893edc0fc738cb8",
+      "name": "Rev. Eliud Kibet",
+      "phone": "0700000020",
+      "email": "eliud.kibet@npbc.co.ke",
+      "exactSeedMatch": true,
+      "schedules": 1,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a81e0029b81372cc029d3b0",
+      "name": "George kinyanjui",
+      "phone": "0707022356",
+      "email": "fcedfv",
+      "exactSeedMatch": false,
+      "schedules": 3,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a8202af9b81372cc029d3b1",
+      "name": "randowm test",
+      "phone": "0707022356",
+      "email": "kinyanjuigeorge827@gmail.com",
+      "exactSeedMatch": false,
+      "schedules": 2,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a8208c4cae10cd7502c29a4",
+      "name": "Milicent",
+      "phone": "0748646432",
+      "email": "wandia002@gmail.com",
+      "exactSeedMatch": false,
+      "schedules": 3,
+      "progressRecords": 0
+    },
+    {
+      "id": "6a8211fdcae10cd7502c29a5",
+      "name": "dxe",
+      "phone": "dec",
+      "email": "dewx",
+      "exactSeedMatch": false,
+      "schedules": 6,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a84dde1aae31e8cc6f5a570",
+      "name": "Andrew Manyeki",
+      "phone": "0710801054",
+      "email": "andrew.manyeki@npbc.co.ke",
+      "exactSeedMatch": false,
+      "schedules": 9,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a84de4eaae31e8cc6f5a571",
+      "name": "Harry randa",
+      "phone": "0712994674",
+      "email": "harry@npbc.co.ke",
+      "exactSeedMatch": false,
+      "schedules": 10,
+      "progressRecords": 1
+    },
+    {
+      "id": "6a84ded9aae31e8cc6f5a572",
+      "name": "david",
+      "phone": "0759940700",
+      "email": "",
+      "exactSeedMatch": false,
+      "schedules": 6,
+      "progressRecords": 1
+    }
+  ]
+}

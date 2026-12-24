@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "inserted": 115,
+    "verified": 115,
+    "removedDummy": 9,
+    "inactiveDummy": 9,
+    "retainedOtherExisting": 9,
+    "totalLecturers": 133,
+    "activeLecturers": 124,
+    "schedules": 81,
+    "progressRecords": 36
+  },
+  "cleanup": [
+    {
+      "name": "Prof. Bernard",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. John Kamau",
+      "action": "Inactive; history retained",
+      "schedules": 6,
+      "progressRecords": 1
+    },
+    {
+      "name": "Rev. Peter Mwangi",
+      "action": "Inactive; history retained",
+      "schedules": 2,
+      "progressRecords": 1
+    },
+    {
+      "name": "Rev. Grace Wanjiku",
+      "action": "Inactive; history retained",
+      "schedules": 2,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Samuel Kiptoo",
+      "action": "Inactive; history retained",
+      "schedules": 3,
+      "progressRecords": 1
+    },
+    {
+      "name": "Rev. David Kimani",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Joseph Kariuki",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. James Njoroge",
+      "action": "Inactive; history retained",
+      "schedules": 9,
+      "progressRecords": 1
+    },
+    {
+      "name": "Rev. Peter Kariuki",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Moses Maina",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Stephen Karanja",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Isaac Mutua",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Andrew Omondi",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Paul Otieno",
+      "action": "Inactive; history retained",
+      "schedules": 7,
+      "progressRecords": 1
+    },
+    {
+      "name": "Rev. Charles Kiprono",
+      "action": "Inactive; history retained",
+      "schedules": 2,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. George Muriithi",
+      "action": "Inactive; history retained",
+      "schedules": 1,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Francis Njuguna",
+      "action": "Removed; no linked history",
+      "schedules": 0,
+      "progressRecords": 0
+    },
+    {
+      "name": "Rev. Eliud Kibet",
+      "action": "Inactive; history retained",
+      "schedules": 1,
+      "progressRecords": 0
+    }
+  ]
+}

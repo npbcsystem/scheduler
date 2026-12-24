@@ -1,0 +1,50 @@
+Existing lecturers retained for classification
+
+These records differ from the original dummy seed data and may contain real contact details or history.
+
+
+
+Rev. john mungai
+Phone: 0724448187
+Email: daniel.mwangii@npbc.co.ke
+Schedules: 9; progress records: 0
+
+Rev. Michael Waweru
+Phone: 0707022356
+Email: michael.waweru@npbc.co.ke
+Schedules: 0; progress records: 0
+
+George kinyanjui
+Phone: 0707022356
+Email: fcedfv
+Schedules: 3; progress records: 1
+
+randowm test
+Phone: 0707022356
+Email: kinyanjuigeorge827@gmail.com
+Schedules: 2; progress records: 0
+
+Milicent
+Phone: 0748646432
+Email: wandia002@gmail.com
+Schedules: 3; progress records: 0
+
+dxe
+Phone: dec
+Email: dewx
+Schedules: 6; progress records: 1
+
+Andrew Manyeki
+Phone: 0710801054
+Email: andrew.manyeki@npbc.co.ke
+Schedules: 9; progress records: 1
+
+Harry randa
+Phone: 0712994674
+Email: harry@npbc.co.ke
+Schedules: 10; progress records: 1
+
+david
+Phone: 0759940700
+Email: 
+Schedules: 6; progress records: 1

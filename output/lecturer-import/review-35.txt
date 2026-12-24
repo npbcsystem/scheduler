@@ -1,0 +1,419 @@
+review-35 — 35 spreadsheet rows
+
+Excel row: 2
+Full name: John Karinguri Mungai
+Phone as submitted: 0724448187
+Normalized phone: 0724448187
+Email as submitted: karingurimungai@gmail.com
+Normalized email: karingurimungai@gmail.com
+Preferred counties: 
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS007 Bibliology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); DIP002 Christian Marriage & Family (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA)
+Review issues: Missing preferred counties; Duplicate email in spreadsheet rows 2, 105; Duplicate phone in spreadsheet rows 2, 105
+
+------------------------------------------------------------
+
+Excel row: 3
+Full name: Aquinas Mutonji Anogoli
+Phone as submitted: +254728497352
+Normalized phone: 0728497352
+Email as submitted: aquinasanogoli.net@gmail.com
+Normalized email: aquinasanogoli.net@gmail.com
+Preferred counties: 
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS006 Church History 1 (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA)
+Review issues: Missing preferred counties; Duplicate email in spreadsheet rows 3, 36; Duplicate phone in spreadsheet rows 3, 36; Duplicate name in spreadsheet rows 3, 36
+
+------------------------------------------------------------
+
+Excel row: 14
+Full name: JANEROSE WARUE MWANIKI[MA,BA]
+Phone as submitted: 0733560953 or 0790863284
+Normalized phone: 07335609530790863284
+Email as submitted: mwaniki.janerose@gmail.com
+Normalized email: mwaniki.janerose@gmail.com
+Preferred counties: Embu; Kajiado; Kiambu; Kirinyaga; Kitui; Machakos; Makueni; Meru; Murang'a; Nairobi; Nakuru; Narok; Nyandarua; Nyeri; Tharaka-Nithi
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS006 Church History 1 (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP006 Writing Better English (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP012 Introduction to Pentecostalism (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Invalid Kenyan phone number
+
+------------------------------------------------------------
+
+Excel row: 18
+Full name: JANET OTIENO
+Phone as submitted: 07299734580
+Normalized phone: 07299734580
+Email as submitted: janetotieno2012@gmail.com
+Normalized email: janetotieno2012@gmail.com
+Preferred counties: Bomet; Bungoma; Embu; Homa Bay; Isiolo; Kajiado; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Kisumu; Machakos; Makueni; Migori; Murang'a; Nairobi; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Siaya; Vihiga
+Courses: CERT003 Soteriology (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); ASS005 Missiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA)
+Review issues: Invalid Kenyan phone number
+
+------------------------------------------------------------
+
+Excel row: 23
+Full name: Weldon Kiprotich Langat
+Phone as submitted: +254792712551
+Normalized phone: 0792712551
+Email as submitted: weldonelangat@gmail.com
+Normalized email: weldonelangat@gmail.com
+Preferred counties: Baringo; Bomet; Bungoma; Elgeyo-Marakwet; Kakamega; Kericho; Nandi; Trans Nzoia; Uasin Gishu; West Pokot
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 23, 27; Duplicate phone in spreadsheet rows 23, 27; Duplicate name in spreadsheet rows 23, 27
+
+------------------------------------------------------------
+
+Excel row: 27
+Full name: Weldon Kiprotich Langat
+Phone as submitted: +254792712551
+Normalized phone: 0792712551
+Email as submitted: weldonelangat@gmail.com
+Normalized email: weldonelangat@gmail.com
+Preferred counties: Baringo; Bomet; Bungoma; Busia; Elgeyo-Marakwet; Kakamega; Kericho; Kisumu; Nandi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 23, 27; Duplicate phone in spreadsheet rows 23, 27; Duplicate name in spreadsheet rows 23, 27
+
+------------------------------------------------------------
+
+Excel row: 36
+Full name: Aquinas Mutonji Anogoli
+Phone as submitted: +254728497352
+Normalized phone: 0728497352
+Email as submitted: aquinasanogoli.net@gmail.com
+Normalized email: aquinasanogoli.net@gmail.com
+Preferred counties: Baringo; Bomet; Bungoma; Busia; Elgeyo-Marakwet; Embu; Homa Bay; Isiolo; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Mombasa; Murang'a; Nairobi; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Siaya; Taita-Taveta; Tana River; Tharaka-Nithi; Trans Nzoia; Uasin Gishu; Vihiga
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS006 Church History 1 (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 3, 36; Duplicate phone in spreadsheet rows 3, 36; Duplicate name in spreadsheet rows 3, 36
+
+------------------------------------------------------------
+
+Excel row: 39
+Full name: Michael Amaya
+Phone as submitted: 0700552147
+Normalized phone: 0700552147
+Email as submitted: indiekahmichael@gmail.com
+Normalized email: indiekahmichael@gmail.com
+Preferred counties: Embu; Kajiado; Kiambu; Kitui; Machakos; Murang'a; Nairobi; Nakuru
+Courses: CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 39, 135; Duplicate name in spreadsheet rows 39, 135
+
+------------------------------------------------------------
+
+Excel row: 40
+Full name: REV. DR.PENINNAH M.GICHAGUA
+Phone as submitted: 0713396261
+Normalized phone: 0713396261
+Email as submitted: peninahgichagua@gmail.com
+Normalized email: peninahgichagua@gmail.com
+Preferred counties: Trans Nzoia; Uasin Gishu
+Courses: CERT005 Christian Counseling (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); DIP002 Christian Marriage & Family (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 40, 125; Duplicate phone in spreadsheet rows 40, 125
+
+------------------------------------------------------------
+
+Excel row: 51
+Full name: Joseph kangalika
+Phone as submitted: 0712855382
+Normalized phone: 0712855382
+Email as submitted: jkangalika@gmail.com
+Normalized email: jkangalika@gmail.com
+Preferred counties: Mombasa
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 51, 56; Duplicate phone in spreadsheet rows 51, 56; Duplicate name in spreadsheet rows 51, 56
+
+------------------------------------------------------------
+
+Excel row: 56
+Full name: Joseph kangalika
+Phone as submitted: +254712855382
+Normalized phone: 0712855382
+Email as submitted: jkangalika@gmail.com
+Normalized email: jkangalika@gmail.com
+Preferred counties: Mombasa
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP012 Introduction to Pentecostalism (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 51, 56; Duplicate phone in spreadsheet rows 51, 56; Duplicate name in spreadsheet rows 51, 56
+
+------------------------------------------------------------
+
+Excel row: 81
+Full name: Mercy Wanjiku Ngugi
+Phone as submitted: 0714590488
+Normalized phone: 0714590488
+Email as submitted: ngugimercy216@gmail.com
+Normalized email: ngugimercy216@gmail.com
+Preferred counties: Bomet; Busia; Embu; Isiolo; Kajiado; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Kisumu; Kitui; Laikipia; Machakos; Makueni; Meru; Migori; Mombasa; Murang'a; Nairobi; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Samburu; Siaya; Taita-Taveta; Tana River; Tharaka-Nithi; Trans Nzoia; Turkana; Uasin Gishu; Vihiga
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 81, 143; Duplicate phone in spreadsheet rows 81, 143; Duplicate name in spreadsheet rows 81, 143
+
+------------------------------------------------------------
+
+Excel row: 82
+Full name: JACKSON MWARO BAYA
+Phone as submitted: +254718193995
+Normalized phone: 0718193995
+Email as submitted: agapebaya246@gmail.com
+Normalized email: agapebaya246@gmail.com
+Preferred counties: Kilifi; Mombasa
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP005 Pneumatology (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 82, 90, 129; Duplicate phone in spreadsheet rows 82, 90, 129; Duplicate name in spreadsheet rows 82, 90, 129
+
+------------------------------------------------------------
+
+Excel row: 85
+Full name: Richard malakwen kosgey
+Phone as submitted: 0720035096
+Normalized phone: 0720035096
+Email as submitted: richkosgey@gmail,com
+Normalized email: richkosgey@gmail,com
+Preferred counties: Embu; Isiolo; Kirinyaga; Meru; Murang'a; Nairobi; Nyeri; Tharaka-Nithi
+Courses: CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Invalid email
+
+------------------------------------------------------------
+
+Excel row: 90
+Full name: JACKSON MWARO BAYA
+Phone as submitted: +254718193995
+Normalized phone: 0718193995
+Email as submitted: agapebaya246@gmail.com
+Normalized email: agapebaya246@gmail.com
+Preferred counties: Kilifi; Mombasa
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 82, 90, 129; Duplicate phone in spreadsheet rows 82, 90, 129; Duplicate name in spreadsheet rows 82, 90, 129
+
+------------------------------------------------------------
+
+Excel row: 91
+Full name: Renson wakhome mwembe
+Phone as submitted: +254721207413
+Normalized phone: 0721207413
+Email as submitted: rmwembe12@gmail.com or rmwembe@yahoo.com 
+Normalized email: rmwembe12@gmail.com or rmwembe@yahoo.com
+Preferred counties: Bomet; Bungoma; Busia; Embu; Kakamega; Kericho; Kiambu; Machakos; Makueni; Meru; Murang'a; Nairobi; Nakuru; Trans Nzoia; Uasin Gishu
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP002 Christian Marriage & Family (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA)
+Review issues: Invalid email
+
+------------------------------------------------------------
+
+Excel row: 98
+Full name: Judy
+Phone as submitted: +254727693206
+Normalized phone: 0727693206
+Email as submitted: owuorjudy@gmail.com
+Normalized email: owuorjudy@gmail.com
+Preferred counties: Embu; Isiolo; Kajiado; Kiambu; Kirinyaga; Kisumu; Laikipia; Machakos; Makueni; Meru; Murang'a; Nairobi; Nakuru; Narok; Nyeri; Siaya
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS006 Church History 1 (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP012 Introduction to Pentecostalism (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 98, 147; Duplicate phone in spreadsheet rows 98, 147
+
+------------------------------------------------------------
+
+Excel row: 105
+Full name: John Mungai
+Phone as submitted: 0724448187
+Normalized phone: 0724448187
+Email as submitted: karingurimungai@gmail.com
+Normalized email: karingurimungai@gmail.com
+Preferred counties: Bomet; Embu; Isiolo; Kiambu; Kirinyaga; Machakos; Meru; Mombasa; Murang'a; Nairobi; Nakuru; Narok; Nyeri; Taita-Taveta
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS003 Communication Skills (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); DIP002 Christian Marriage & Family (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 2, 105; Duplicate phone in spreadsheet rows 2, 105
+
+------------------------------------------------------------
+
+Excel row: 108
+Full name: ZACHARY MUCHIRI MWARIRI
+Phone as submitted: 0712 282 637 or 0756 500 921
+Normalized phone: 07122826370756500921
+Email as submitted: muchirizachary30@gmail.com
+Normalized email: muchirizachary30@gmail.com
+Preferred counties: Baringo; Bomet; Bungoma; Busia; Elgeyo-Marakwet; Embu; Garissa; Homa Bay; Isiolo; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Mandera; Marsabit; Meru; Migori; Mombasa; Murang'a; Nairobi; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Samburu; Siaya; Taita-Taveta; Tana River; Tharaka-Nithi; Trans Nzoia; Turkana; Uasin Gishu; Vihiga; Wajir; West Pokot
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP012 Introduction to Pentecostalism (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Invalid Kenyan phone number
+
+------------------------------------------------------------
+
+Excel row: 109
+Full name: Absolom Ntaita Nyamosi
+Phone as submitted: +254727571894
+Normalized phone: 0727571894
+Email as submitted: absolomnyamosi@gmail.com
+Normalized email: absolomnyamosi@gmail.com
+Preferred counties: Bomet; Homa Bay; Kakamega; Kericho; Kisii; Kisumu; Migori; Nakuru; Narok; Nyamira; Vihiga
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA)
+Review issues: Duplicate phone in spreadsheet rows 109, 110; Duplicate name in spreadsheet rows 109, 110
+
+------------------------------------------------------------
+
+Excel row: 110
+Full name: Absolom Ntaita Nyamosi
+Phone as submitted: +254727571894
+Normalized phone: 0727571894
+Email as submitted: absolomnyamosi@gmail.com Mo
+Normalized email: absolomnyamosi@gmail.com mo
+Preferred counties: Bomet; Busia; Homa Bay; Kakamega; Kericho; Kisii; Kisumu; Migori; Nakuru; Narok; Nyamira; Vihiga
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Invalid email; Duplicate phone in spreadsheet rows 109, 110; Duplicate name in spreadsheet rows 109, 110
+
+------------------------------------------------------------
+
+Excel row: 114
+Full name: Catherine K. Nduati
+Phone as submitted: 720576018
+Normalized phone: 720576018
+Email as submitted: Catherinekabiu@gmail.com
+Normalized email: catherinekabiu@gmail.com
+Preferred counties: Kiambu; Machakos; Murang'a; Nairobi
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); ASS006 Church History 1 (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA)
+Review issues: Invalid Kenyan phone number
+
+------------------------------------------------------------
+
+Excel row: 115
+Full name: dedan Gitari Marete
+Phone as submitted: 0722919308
+Normalized phone: 0722919308
+Email as submitted: 9226-  00300 Nairobi 
+Normalized email: 9226- 00300 nairobi
+Preferred counties: Baringo; Bomet; Embu; Isiolo; Kajiado; Kiambu; Kirinyaga; Kitui; Laikipia; Machakos; Makueni; Meru; Murang'a; Nairobi; Nakuru; Narok; Nyeri; Taita-Taveta; Tharaka-Nithi
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS006 Church History 1 (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP012 Introduction to Pentecostalism (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Invalid email
+
+------------------------------------------------------------
+
+Excel row: 120
+Full name: Charles Mwangi
+Phone as submitted: 700534735
+Normalized phone: 700534735
+Email as submitted: Charloss2000@gmail.com 
+Normalized email: charloss2000@gmail.com
+Preferred counties: Kiambu; Kirinyaga; Machakos; Mombasa; Nairobi
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); ASS006 Church History 1 (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE)
+Review issues: Invalid Kenyan phone number; Duplicate email in spreadsheet rows 120, 121, 146; Duplicate phone in spreadsheet rows 120, 121; Duplicate name in spreadsheet rows 120, 121, 146
+
+------------------------------------------------------------
+
+Excel row: 121
+Full name: Charles Mwangi
+Phone as submitted: 700534735
+Normalized phone: 700534735
+Email as submitted: Charloss2000@gmail.com 
+Normalized email: charloss2000@gmail.com
+Preferred counties: Kiambu; Kirinyaga; Machakos; Mombasa; Nairobi
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); ASS006 Church History 1 (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE)
+Review issues: Invalid Kenyan phone number; Duplicate email in spreadsheet rows 120, 121, 146; Duplicate phone in spreadsheet rows 120, 121; Duplicate name in spreadsheet rows 120, 121, 146
+
+------------------------------------------------------------
+
+Excel row: 122
+Full name: Martin Gitonga Maina
+Phone as submitted: 0795107678
+Normalized phone: 0795107678
+Email as submitted: martyndestin2014@gmail.com/ martin.gitonga@npbc.co.ke
+Normalized email: martyndestin2014@gmail.com/ martin.gitonga@npbc.co.ke
+Preferred counties: Baringo; Bomet; Bungoma; Busia; Elgeyo-Marakwet; Embu; Homa Bay; Isiolo; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Laikipia; Machakos; Meru; Migori; Mombasa; Murang'a; Nairobi; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Samburu; Trans Nzoia; Turkana; Uasin Gishu; Vihiga; West Pokot
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS006 Church History 1 (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP004 Principles of Research Methods (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP006 Writing Better English (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Invalid email
+
+------------------------------------------------------------
+
+Excel row: 124
+Full name: Jael Oyucho
+Phone as submitted: 0725937075
+Normalized phone: 0725937075
+Email as submitted: elijael12@gmail.com
+Normalized email: elijael12@gmail.com
+Preferred counties: Kajiado; Nairobi
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 124, 137; Duplicate phone in spreadsheet rows 124, 137; Duplicate name in spreadsheet rows 124, 137
+
+------------------------------------------------------------
+
+Excel row: 125
+Full name: Rev.Peninnah Gichagua
+Phone as submitted: 0713396261
+Normalized phone: 0713396261
+Email as submitted: peninahgichagua@gmail.com
+Normalized email: peninahgichagua@gmail.com
+Preferred counties: Trans Nzoia; Turkana; Uasin Gishu; West Pokot
+Courses: CERT003 Soteriology (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP012 Introduction to Pentecostalism (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 40, 125; Duplicate phone in spreadsheet rows 40, 125
+
+------------------------------------------------------------
+
+Excel row: 129
+Full name: JACKSON MWARO BAYA
+Phone as submitted: 0718193995
+Normalized phone: 0718193995
+Email as submitted: agapebaya246@gmail.com
+Normalized email: agapebaya246@gmail.com
+Preferred counties: Kilifi; Mombasa
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 82, 90, 129; Duplicate phone in spreadsheet rows 82, 90, 129; Duplicate name in spreadsheet rows 82, 90, 129
+
+------------------------------------------------------------
+
+Excel row: 135
+Full name: Michael Amaya
+Phone as submitted: 0700554147
+Normalized phone: 0700554147
+Email as submitted: indiekahmichael@gmail.com
+Normalized email: indiekahmichael@gmail.com
+Preferred counties: Kajiado; Kiambu; Machakos; Murang'a; Nairobi
+Courses: CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 39, 135; Duplicate name in spreadsheet rows 39, 135
+
+------------------------------------------------------------
+
+Excel row: 137
+Full name: Jael Oyucho
+Phone as submitted: 254725937075
+Normalized phone: 0725937075
+Email as submitted: elijael12@gmail.com
+Normalized email: elijael12@gmail.com
+Preferred counties: Kajiado; Nairobi
+Courses: CERT003 Soteriology (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 124, 137; Duplicate phone in spreadsheet rows 124, 137; Duplicate name in spreadsheet rows 124, 137
+
+------------------------------------------------------------
+
+Excel row: 143
+Full name: Mercy Wanjiku Ngugi
+Phone as submitted: 0714590488
+Normalized phone: 0714590488
+Email as submitted: ngugimercy216@gmail.com
+Normalized email: ngugimercy216@gmail.com
+Preferred counties: Baringo; Bomet; Bungoma; Busia; Elgeyo-Marakwet; Embu; Homa Bay; Isiolo; Kajiado; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Kitui; Laikipia; Machakos; Makueni; Meru; Mombasa; Murang'a; Nairobi; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Samburu; Siaya; Taita-Taveta; Tharaka-Nithi; Trans Nzoia; Uasin Gishu; Vihiga
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS002 Christian Ethics (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 81, 143; Duplicate phone in spreadsheet rows 81, 143; Duplicate name in spreadsheet rows 81, 143
+
+------------------------------------------------------------
+
+Excel row: 146
+Full name: Charles Mwangi
+Phone as submitted: 0700534735
+Normalized phone: 0700534735
+Email as submitted: Charloss2000@gmail.com
+Normalized email: charloss2000@gmail.com
+Preferred counties: Kiambu; Kirinyaga; Machakos; Meru; Murang'a; Nairobi
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); ASS006 Church History 1 (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE)
+Review issues: Duplicate email in spreadsheet rows 120, 121, 146; Duplicate name in spreadsheet rows 120, 121, 146
+
+------------------------------------------------------------
+
+Excel row: 147
+Full name: Judith Achieng Owuor
+Phone as submitted: +254727693206
+Normalized phone: 0727693206
+Email as submitted: owuorjudy@gmail.com
+Normalized email: owuorjudy@gmail.com
+Preferred counties: Bomet; Garissa; Isiolo; Kajiado; Kiambu; Kirinyaga; Kisumu; Kitui; Laikipia; Machakos; Makueni; Meru; Murang'a; Nairobi; Nakuru; Narok; Nyandarua; Nyeri; Siaya; Vihiga
+Courses: CERT001 Principles of Study (CERTIFICATE); CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS002 Christian Ethics (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS006 Church History 1 (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS008 Anthropology and Hamartiology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); ASS011 Comparative Religions (ASSOCIATE); ASS012 Church History 2 (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP006 Writing Better English (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA); DIP012 Introduction to Pentecostalism (DIPLOMA); DIP011 Apologetics (DIPLOMA)
+Review issues: Duplicate email in spreadsheet rows 98, 147; Duplicate phone in spreadsheet rows 98, 147
+
+------------------------------------------------------------
+
+Excel row: 151
+Full name: Moses Gitonga Nkonge
+Phone as submitted: +254725254366
+Normalized phone: 0725254366
+Email as submitted: N/A
+Normalized email: n/a
+Preferred counties: Embu; Kajiado; Kiambu; Kirinyaga; Kitui; Laikipia; Machakos; Makueni; Meru; Murang'a; Nairobi; Nakuru; Nyeri; Tharaka-Nithi
+Courses: CERT002 Introduction to the Old Testament (CERTIFICATE); CERT003 Soteriology (CERTIFICATE); CERT004 God and Angels (CERTIFICATE); CERT005 Christian Counseling (CERTIFICATE); CERT006 Genesis (CERTIFICATE); CERT007 Introduction to the New Testament (CERTIFICATE); CERT008 Hermeneutics (CERTIFICATE); CERT009 Evangelism and Discipleship (CERTIFICATE); CERT010 Romans & Galatians (CERTIFICATE); CERT011 Homiletics (CERTIFICATE); CERT012 Eschatology (CERTIFICATE); ASS001 Ministry to Children (ASSOCIATE); ASS003 Communication Skills (ASSOCIATE); ASS004 Christology (ASSOCIATE); ASS005 Missiology (ASSOCIATE); ASS007 Bibliology (ASSOCIATE); ASS009 Ecclesiology (ASSOCIATE); ASS010 Pastoral Care and Ministry (ASSOCIATE); DIP001 Acts (DIPLOMA); DIP002 Christian Marriage & Family (DIPLOMA); DIP003 Church Leadership, Management & Governance (DIPLOMA); DIP005 Pneumatology (DIPLOMA); DIP007 Corinthians (DIPLOMA); DIP008 Church Ceremonies and Ordinances (DIPLOMA); DIP009 Wisdom Literature (DIPLOMA); DIP010 Principles of Teaching (DIPLOMA)
+Review issues: Invalid email

@@ -1,0 +1,2818 @@
+{
+  "createdAt": "2026-12-22T19:38:14.390Z",
+  "database": "npbc_scheduler",
+  "lecturers": [
+    {
+      "_id": "6a68d3723893edc0fc738ca5",
+      "name": "Prof. Bernard",
+      "phone": "0700000001",
+      "email": "bernard@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da92",
+        "6a2869633f6b211fa860da96",
+        "6a2869633f6b211fa860da9b",
+        "6a2869633f6b211fa860da9c",
+        "6a2869633f6b211fa860daa2",
+        "6a2869633f6b211fa860da94"
+      ],
+      "preferredRegions": [
+        "Nairobi"
+      ],
+      "secondaryRegions": [
+        "Kiambu",
+        "Machakos"
+      ],
+      "availability": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.782Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738ca6",
+      "name": "Rev. John Kamau",
+      "phone": "0700000002",
+      "email": "john@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da8d",
+        "6a2869633f6b211fa860da8f",
+        "6a2869633f6b211fa860da81",
+        "6a2869633f6b211fa860da86",
+        "6a2869633f6b211fa860da8a"
+      ],
+      "preferredRegions": [
+        "Nakuru"
+      ],
+      "secondaryRegions": [
+        "Nairobi"
+      ],
+      "availability": [
+        1,
+        2,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.785Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738ca7",
+      "name": "Rev. Peter Mwangi",
+      "phone": "0700000003",
+      "email": "peter@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da90",
+        "6a2869633f6b211fa860da95",
+        "6a2869633f6b211fa860da83",
+        "6a2869633f6b211fa860da8b",
+        "6a2869633f6b211fa860da9d"
+      ],
+      "preferredRegions": [
+        "Nyeri"
+      ],
+      "secondaryRegions": [
+        "Nairobi"
+      ],
+      "availability": [
+        1,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.785Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738ca8",
+      "name": "Rev. Grace Wanjiku",
+      "phone": "0700000004",
+      "email": "grace@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da8e",
+        "6a2869633f6b211fa860da97",
+        "6a2869633f6b211fa860da85",
+        "6a2869633f6b211fa860da9a",
+        "6a2869633f6b211fa860daa3"
+      ],
+      "preferredRegions": [
+        "Kisumu"
+      ],
+      "secondaryRegions": [
+        "Nakuru"
+      ],
+      "availability": [
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 3,
+      "currentAssignments": 2,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.785Z",
+      "updatedAt": "2026-11-16T22:27:41.251Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738ca9",
+      "name": "Rev. Samuel Kiptoo",
+      "phone": "0700000005",
+      "email": "samuel@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da93",
+        "6a2869633f6b211fa860da82",
+        "6a2869633f6b211fa860da89",
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da9f"
+      ],
+      "preferredRegions": [
+        "Mombasa"
+      ],
+      "secondaryRegions": [
+        "Nairobi"
+      ],
+      "availability": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 5,
+      "currentAssignments": 1,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.785Z",
+      "updatedAt": "2026-11-16T22:26:36.499Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738caa",
+      "name": "Rev. David Kimani",
+      "phone": "0700000006",
+      "email": "david.kimani@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da91",
+        "6a2869633f6b211fa860da84",
+        "6a2869633f6b211fa860da88",
+        "6a2869633f6b211fa860da9e",
+        "6a2869633f6b211fa860daa1"
+      ],
+      "preferredRegions": [
+        "Nairobi"
+      ],
+      "secondaryRegions": [
+        "Kiambu"
+      ],
+      "availability": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.786Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cab",
+      "name": "Rev. Joseph Kariuki",
+      "phone": "0700000007",
+      "email": "joseph.kariuki@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da94",
+        "6a2869633f6b211fa860da96",
+        "6a2869633f6b211fa860da87",
+        "6a2869633f6b211fa860da9b",
+        "6a2869633f6b211fa860daa0"
+      ],
+      "preferredRegions": [
+        "Kiambu"
+      ],
+      "secondaryRegions": [
+        "Nairobi"
+      ],
+      "availability": [
+        1,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.786Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cac",
+      "name": "Rev. john mungai",
+      "phone": "0724448187",
+      "email": "daniel.mwangii@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da8d",
+        "6a2869633f6b211fa860da81",
+        "6a2869633f6b211fa860da89",
+        "6a2869633f6b211fa860da9c",
+        "6a2869633f6b211fa860daa2",
+        "6a28717f65f8cb4ca61bf09b",
+        "6a2869633f6b211fa860da97",
+        "6a2869633f6b211fa860da96",
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da92"
+      ],
+      "preferredRegions": [
+        "Nakuru",
+        "Mombasa",
+        "Kisumu",
+        "Other"
+      ],
+      "secondaryRegions": [
+        "Eldoret",
+        "Nairobi"
+      ],
+      "availability": [
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 2,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.786Z",
+      "updatedAt": "2026-11-16T22:28:01.149Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cad",
+      "name": "Rev. James Njoroge",
+      "phone": "0700000009",
+      "email": "james.njoroge@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da8f",
+        "6a2869633f6b211fa860da92",
+        "6a2869633f6b211fa860da82",
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da9f"
+      ],
+      "preferredRegions": [
+        "Nyeri"
+      ],
+      "secondaryRegions": [
+        "Kiambu"
+      ],
+      "availability": [
+        1,
+        2,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 1,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.786Z",
+      "updatedAt": "2026-11-16T22:26:33.473Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cae",
+      "name": "Rev. Peter Kariuki",
+      "phone": "0700000010",
+      "email": "peter.kariuki@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da90",
+        "6a2869633f6b211fa860da97",
+        "6a2869633f6b211fa860da83",
+        "6a2869633f6b211fa860da9d",
+        "6a2869633f6b211fa860daa3"
+      ],
+      "preferredRegions": [
+        "Meru"
+      ],
+      "secondaryRegions": [
+        "Nyeri"
+      ],
+      "availability": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 5,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.787Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738caf",
+      "name": "Rev. Moses Maina",
+      "phone": "0700000011",
+      "email": "moses.maina@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da8e",
+        "6a2869633f6b211fa860da85",
+        "6a2869633f6b211fa860da8a",
+        "6a2869633f6b211fa860da9a",
+        "6a2869633f6b211fa860daa1"
+      ],
+      "preferredRegions": [
+        "Kisumu"
+      ],
+      "secondaryRegions": [
+        "Nakuru"
+      ],
+      "availability": [
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 3,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.787Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb0",
+      "name": "Rev. Stephen Karanja",
+      "phone": "0700000012",
+      "email": "stephen.karanja@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da91",
+        "6a2869633f6b211fa860da95",
+        "6a2869633f6b211fa860da86",
+        "6a2869633f6b211fa860da9e",
+        "6a2869633f6b211fa860daa0"
+      ],
+      "preferredRegions": [
+        "Mombasa"
+      ],
+      "secondaryRegions": [
+        "Nairobi"
+      ],
+      "availability": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 5,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.787Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb1",
+      "name": "Rev. Isaac Mutua",
+      "phone": "0700000013",
+      "email": "isaac.mutua@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da93",
+        "6a2869633f6b211fa860da96",
+        "6a2869633f6b211fa860da87",
+        "6a2869633f6b211fa860da9b",
+        "6a2869633f6b211fa860da9d"
+      ],
+      "preferredRegions": [
+        "Machakos"
+      ],
+      "secondaryRegions": [
+        "Nairobi"
+      ],
+      "availability": [
+        1,
+        2,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.787Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb2",
+      "name": "Rev. Andrew Omondi",
+      "phone": "0700000014",
+      "email": "andrew.omondi@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da94",
+        "6a2869633f6b211fa860da97",
+        "6a2869633f6b211fa860da88",
+        "6a2869633f6b211fa860da9c",
+        "6a2869633f6b211fa860da9f"
+      ],
+      "preferredRegions": [
+        "Kisumu"
+      ],
+      "secondaryRegions": [
+        "Kakamega"
+      ],
+      "availability": [
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.787Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb3",
+      "name": "Rev. Paul Otieno",
+      "phone": "0700000015",
+      "email": "paul.otieno@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da8d",
+        "6a2869633f6b211fa860da92",
+        "6a2869633f6b211fa860da89",
+        "6a2869633f6b211fa860da9a",
+        "6a2869633f6b211fa860daa2"
+      ],
+      "preferredRegions": [
+        "Kisumu"
+      ],
+      "secondaryRegions": [
+        "Nairobi"
+      ],
+      "availability": [
+        1,
+        2,
+        3
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.787Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb4",
+      "name": "Rev. Charles Kiprono",
+      "phone": "0700000016",
+      "email": "charles.kiprono@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da8e",
+        "6a2869633f6b211fa860da95",
+        "6a2869633f6b211fa860da8a",
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860daa3"
+      ],
+      "preferredRegions": [
+        "Nakuru"
+      ],
+      "secondaryRegions": [
+        "Eldoret"
+      ],
+      "availability": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 5,
+      "currentAssignments": 1,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.788Z",
+      "updatedAt": "2026-11-16T22:26:34.772Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb5",
+      "name": "Rev. Michael Waweru",
+      "phone": "0707022356",
+      "email": "michael.waweru@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da8f",
+        "6a2869633f6b211fa860da91",
+        "6a2869633f6b211fa860da8b",
+        "6a2869633f6b211fa860da9b",
+        "6a2869633f6b211fa860da9e"
+      ],
+      "preferredRegions": [
+        "Kiambu"
+      ],
+      "secondaryRegions": [
+        "Nairobi"
+      ],
+      "availability": [
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.788Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb6",
+      "name": "Rev. George Muriithi",
+      "phone": "0700000018",
+      "email": "george.muriithi@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da90",
+        "6a2869633f6b211fa860da93",
+        "6a2869633f6b211fa860da84",
+        "6a2869633f6b211fa860da9d",
+        "6a2869633f6b211fa860daa1"
+      ],
+      "preferredRegions": [
+        "Nyeri"
+      ],
+      "secondaryRegions": [
+        "Meru"
+      ],
+      "availability": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.788Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb7",
+      "name": "Rev. Francis Njuguna",
+      "phone": "0700000019",
+      "email": "francis.njuguna@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da94",
+        "6a2869633f6b211fa860da96",
+        "6a2869633f6b211fa860da85",
+        "6a2869633f6b211fa860da9c",
+        "6a2869633f6b211fa860daa0"
+      ],
+      "preferredRegions": [
+        "Nairobi"
+      ],
+      "secondaryRegions": [
+        "Kiambu"
+      ],
+      "availability": [
+        1,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 5,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.788Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a68d3723893edc0fc738cb8",
+      "name": "Rev. Eliud Kibet",
+      "phone": "0700000020",
+      "email": "eliud.kibet@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da95",
+        "6a2869633f6b211fa860da97",
+        "6a2869633f6b211fa860da86",
+        "6a2869633f6b211fa860da9a",
+        "6a2869633f6b211fa860da9f"
+      ],
+      "preferredRegions": [
+        "Eldoret"
+      ],
+      "secondaryRegions": [
+        "Nakuru"
+      ],
+      "availability": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "__v": 0,
+      "createdAt": "2026-07-28T16:06:10.788Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z"
+    },
+    {
+      "_id": "6a81e0029b81372cc029d3b0",
+      "name": "George kinyanjui",
+      "phone": "0707022356",
+      "courses": [
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da9f",
+        "6a2869633f6b211fa860da93"
+      ],
+      "preferredRegions": [
+        "Nairobi",
+        "Kiambu",
+        "Mombasa",
+        "Kisumu"
+      ],
+      "secondaryRegions": [
+        "Eldoret",
+        "Kisumu"
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "createdAt": "2026-08-16T16:06:26.903Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z",
+      "__v": 0,
+      "email": "fcedfv"
+    },
+    {
+      "_id": "6a8202af9b81372cc029d3b1",
+      "name": "randowm test",
+      "phone": "0707022356",
+      "email": "kinyanjuigeorge827@gmail.com",
+      "courses": [
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da96",
+        "6a2869633f6b211fa860da8e",
+        "6a2869633f6b211fa860da89",
+        "6a2869633f6b211fa860da87"
+      ],
+      "preferredRegions": [
+        "Nairobi",
+        "Kiambu"
+      ],
+      "secondaryRegions": [
+        "Nakuru",
+        "Eldoret"
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "createdAt": "2026-08-16T18:34:23.700Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8208c4cae10cd7502c29a4",
+      "name": "Milicent",
+      "phone": "0748646432",
+      "email": "wandia002@gmail.com",
+      "courses": [
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da96",
+        "6a2869633f6b211fa860da95",
+        "6a2869633f6b211fa860da8d"
+      ],
+      "preferredRegions": [
+        "Machakos",
+        "Kiambu",
+        "Mombasa",
+        "Nairobi"
+      ],
+      "secondaryRegions": [
+        "Meru",
+        "Mombasa",
+        "Nairobi"
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 1,
+      "createdAt": "2026-08-16T19:00:20.667Z",
+      "updatedAt": "2026-11-16T22:26:30.446Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8211fdcae10cd7502c29a5",
+      "name": "dxe",
+      "phone": "dec",
+      "email": "dewx",
+      "courses": [
+        "6a2869633f6b211fa860da99"
+      ],
+      "preferredRegions": [
+        "Kiambu",
+        "Mombasa",
+        "Eldoret"
+      ],
+      "secondaryRegions": [
+        "ALL"
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "createdAt": "2026-08-16T19:39:41.038Z",
+      "updatedAt": "2026-11-16T22:26:27.811Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a84dde1aae31e8cc6f5a570",
+      "name": "Andrew Manyeki",
+      "phone": "0710801054",
+      "email": "andrew.manyeki@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da8d",
+        "6a2869633f6b211fa860da84",
+        "6a2869633f6b211fa860da81",
+        "6a2869633f6b211fa860da8a",
+        "6a2869633f6b211fa860da98",
+        "6a2869633f6b211fa860da9a",
+        "6a2869633f6b211fa860da88",
+        "6a2869633f6b211fa860daa1",
+        "6a2869633f6b211fa860daa0",
+        "6a2869633f6b211fa860da9b",
+        "6a2869633f6b211fa860da97",
+        "6a2869633f6b211fa860da91",
+        "6a2869633f6b211fa860da86"
+      ],
+      "preferredRegions": [
+        "Kiambu",
+        "Nairobi",
+        "Mombasa",
+        "Machakos",
+        "Kitui"
+      ],
+      "secondaryRegions": [
+        "ALL"
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 1,
+      "createdAt": "2026-08-18T22:34:09.720Z",
+      "updatedAt": "2026-11-16T22:26:31.744Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a84de4eaae31e8cc6f5a571",
+      "name": "Harry randa",
+      "phone": "0712994674",
+      "email": "harry@npbc.co.ke",
+      "courses": [
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da96",
+        "6a2869633f6b211fa860da89",
+        "6a2869633f6b211fa860da81",
+        "6a2869633f6b211fa860da85",
+        "6a2869633f6b211fa860da97",
+        "6a2869633f6b211fa860daa1",
+        "6a2869633f6b211fa860da88",
+        "6a2869633f6b211fa860da9e",
+        "6a28717f65f8cb4ca61bf09b",
+        "6a2869633f6b211fa860da8c",
+        "6a2869633f6b211fa860da92",
+        "6a2869633f6b211fa860da94",
+        "6a2869633f6b211fa860da93"
+      ],
+      "preferredRegions": [
+        "Isiolo",
+        "Kitui",
+        "Meru",
+        "Mombasa",
+        "Nairobi",
+        "Nakuru"
+      ],
+      "secondaryRegions": [
+        "ALL"
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 5,
+      "currentAssignments": 1,
+      "createdAt": "2026-08-18T22:35:58.015Z",
+      "updatedAt": "2026-11-16T22:26:38.010Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a84ded9aae31e8cc6f5a572",
+      "name": "david",
+      "phone": "0759940700",
+      "email": "",
+      "courses": [
+        "6a2869633f6b211fa860da99",
+        "6a2869633f6b211fa860da95",
+        "6a2869633f6b211fa860daa2",
+        "6a2869633f6b211fa860da93",
+        "6a2869633f6b211fa860da98",
+        "6a2869633f6b211fa860daa3",
+        "6a2869633f6b211fa860da8b",
+        "6a2869633f6b211fa860daa0",
+        "6a2869633f6b211fa860da9a",
+        "6a28717f65f8cb4ca61bf09b",
+        "6a2869633f6b211fa860da92",
+        "6a2869633f6b211fa860da8c"
+      ],
+      "preferredRegions": [
+        "Isiolo",
+        "Kiambu",
+        "Kisumu",
+        "Kitui",
+        "Machakos",
+        "Meru",
+        "Mombasa",
+        "Nairobi",
+        "Nakuru",
+        "Nyeri"
+      ],
+      "secondaryRegions": [
+        "ALL"
+      ],
+      "active": true,
+      "maxAssignmentsPerMonth": 4,
+      "currentAssignments": 0,
+      "createdAt": "2026-08-18T22:38:17.775Z",
+      "updatedAt": "2026-11-16T22:27:40.819Z",
+      "__v": 0
+    }
+  ],
+  "courses": [
+    {
+      "_id": "6a2869633f6b211fa860da81",
+      "name": "Principles of Study",
+      "code": "CERT001",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.409Z",
+      "updatedAt": "2026-06-09T19:28:35.409Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da82",
+      "name": "Introduction to the Old Testament",
+      "code": "CERT002",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.411Z",
+      "updatedAt": "2026-06-09T19:28:35.411Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da84",
+      "name": "God and Angels",
+      "code": "CERT004",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.411Z",
+      "updatedAt": "2026-06-09T19:28:35.411Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da87",
+      "name": "Introduction to the New Testament",
+      "code": "CERT007",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.411Z",
+      "updatedAt": "2026-06-09T19:28:35.411Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da89",
+      "name": "Evangelism and Discipleship",
+      "code": "CERT009",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.411Z",
+      "updatedAt": "2026-06-09T19:28:35.411Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da8d",
+      "name": "Ministry to Children",
+      "code": "ASS001",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da8e",
+      "name": "Christian Ethics",
+      "code": "ASS002",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da95",
+      "name": "Ecclesiology",
+      "code": "ASS009",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da96",
+      "name": "Pastoral Care and Ministry",
+      "code": "ASS010",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da99",
+      "name": "Acts",
+      "code": "DIP001",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da9d",
+      "name": "Pneumatology",
+      "code": "DIP005",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da9f",
+      "name": "Corinthians",
+      "code": "DIP007",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da86",
+      "name": "Genesis",
+      "code": "CERT006",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.411Z",
+      "updatedAt": "2026-06-09T19:28:35.411Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da8a",
+      "name": "Romans & Galatians",
+      "code": "CERT010",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da8c",
+      "name": "Eschatology",
+      "code": "CERT012",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da8f",
+      "name": "Communication Skills",
+      "code": "ASS003",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da92",
+      "name": "Church History 1",
+      "code": "ASS006",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da94",
+      "name": "Anthropology and Hamartiology",
+      "code": "ASS008",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da83",
+      "name": "Soteriology",
+      "code": "CERT003",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.411Z",
+      "updatedAt": "2026-06-09T19:28:35.411Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da85",
+      "name": "Christian Counseling",
+      "code": "CERT005",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.411Z",
+      "updatedAt": "2026-06-09T19:28:35.411Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da8b",
+      "name": "Homiletics",
+      "code": "CERT011",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da91",
+      "name": "Missiology",
+      "code": "ASS005",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da97",
+      "name": "Comparative Religions",
+      "code": "ASS011",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da9b",
+      "name": "Church Leadership, Management & Governance",
+      "code": "DIP003",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860daa0",
+      "name": "Church Ceremonies and Ordinances",
+      "code": "DIP008",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860daa1",
+      "name": "Wisdom Literature",
+      "code": "DIP009",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da88",
+      "name": "Hermeneutics",
+      "code": "CERT008",
+      "level": "CERTIFICATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.411Z",
+      "updatedAt": "2026-06-09T19:28:35.411Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da90",
+      "name": "Christology",
+      "code": "ASS004",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da93",
+      "name": "Bibliology",
+      "code": "ASS007",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.412Z",
+      "updatedAt": "2026-06-09T19:28:35.412Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da98",
+      "name": "Church History 2",
+      "code": "ASS012",
+      "level": "ASSOCIATE",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da9a",
+      "name": "Christian Marriage & Family",
+      "code": "DIP002",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da9c",
+      "name": "Principles of Research Methods",
+      "code": "DIP004",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860da9e",
+      "name": "Writing Better English",
+      "code": "DIP006",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860daa2",
+      "name": "Principles of Teaching",
+      "code": "DIP010",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a2869633f6b211fa860daa3",
+      "name": "New Religious Movements",
+      "code": "DIP011",
+      "level": "DIPLOMA",
+      "__v": 0,
+      "createdAt": "2026-06-09T19:28:35.413Z",
+      "updatedAt": "2026-06-09T19:28:35.413Z"
+    },
+    {
+      "_id": "6a28717f65f8cb4ca61bf09b",
+      "name": "Pentecostalism",
+      "code": "DIP012",
+      "level": "DIPLOMA",
+      "createdAt": "2026-06-09T20:03:11.629Z",
+      "updatedAt": "2026-06-09T20:03:11.629Z",
+      "__v": 0
+    }
+  ],
+  "schedules": [
+    {
+      "_id": "6aacf73e993216f0336ad6be",
+      "year": 2026,
+      "month": 9,
+      "week": 3,
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-09-18T08:33:02.548Z",
+      "updatedAt": "2026-09-18T08:35:34.820Z",
+      "__v": 0
+    },
+    {
+      "_id": "6aacf740993216f0336ad6c0",
+      "year": 2026,
+      "month": 9,
+      "week": 3,
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738ca6",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-09-18T08:33:04.973Z",
+      "updatedAt": "2026-09-18T08:34:35.162Z",
+      "__v": 0
+    },
+    {
+      "_id": "6aacf742993216f0336ad6c2",
+      "year": 2026,
+      "month": 9,
+      "week": 3,
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-09-18T08:33:06.842Z",
+      "updatedAt": "2026-09-18T08:34:35.162Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb6b993216f0336ad6c4",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7050",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738ca6",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T14:59:55.225Z",
+      "updatedAt": "2026-10-15T12:27:49.330Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb6d993216f0336ad6c6",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7050",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "CANCELLED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T14:59:57.103Z",
+      "updatedAt": "2026-10-15T12:27:40.616Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb6f993216f0336ad6c8",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7051",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T14:59:59.260Z",
+      "updatedAt": "2026-10-15T12:27:50.179Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb70993216f0336ad6c9",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T15:00:00.872Z",
+      "updatedAt": "2026-10-15T12:27:51.022Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb72993216f0336ad6ca",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a84ded9aae31e8cc6f5a572",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T15:00:02.510Z",
+      "updatedAt": "2026-10-15T12:27:51.869Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb75993216f0336ad6cc",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738ca9",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T15:00:05.211Z",
+      "updatedAt": "2026-10-15T12:27:52.721Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb77993216f0336ad6ce",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da90",
+      "lecturer": "6a68d3723893edc0fc738ca7",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T15:00:07.093Z",
+      "updatedAt": "2026-10-15T12:27:53.562Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb78993216f0336ad6d0",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a81e0029b81372cc029d3b0",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T15:00:08.983Z",
+      "updatedAt": "2026-10-15T12:27:54.405Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb7c993216f0336ad6d2",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T15:00:12.191Z",
+      "updatedAt": "2026-10-15T12:27:55.246Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb7e993216f0336ad6d4",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cb3",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T15:00:14.612Z",
+      "updatedAt": "2026-10-15T12:27:56.089Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb80993216f0336ad6d6",
+      "year": 2026,
+      "month": 10,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a8211fdcae10cd7502c29a5",
+      "status": "COMPLETED",
+      "source": "AUTO",
+      "createdAt": "2026-10-05T15:00:16.751Z",
+      "updatedAt": "2026-10-15T12:27:56.929Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac74926993216f0336ad6d8",
+      "year": 2026,
+      "month": 10,
+      "week": 4,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-08T07:41:26.995Z",
+      "updatedAt": "2026-10-08T07:43:16.967Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac74929993216f0336ad6da",
+      "year": 2026,
+      "month": 10,
+      "week": 4,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cb3",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-08T07:41:29.541Z",
+      "updatedAt": "2026-10-08T07:43:16.967Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac7492b993216f0336ad6dc",
+      "year": 2026,
+      "month": 10,
+      "week": 4,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-08T07:41:31.514Z",
+      "updatedAt": "2026-10-08T07:43:16.967Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb83d993216f0336ad6de",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d7055",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da83",
+      "lecturer": "6a68d3723893edc0fc738ca7",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:36:45.747Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb83f993216f0336ad6e0",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d7055",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a8208c4cae10cd7502c29a4",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:36:47.826Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb841993216f0336ad6e1",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d7056",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a8211fdcae10cd7502c29a5",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:36:49.808Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb843993216f0336ad6e3",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704f",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:36:51.796Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb846993216f0336ad6e5",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704f",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:36:54.066Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb848993216f0336ad6e6",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738ca6",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:36:56.046Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb84a993216f0336ad6e7",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cb3",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:36:58.028Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb84b993216f0336ad6e8",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a81e0029b81372cc029d3b0",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:36:59.733Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb84e993216f0336ad6ea",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:37:02.863Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb851993216f0336ad6ec",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8e",
+      "lecturer": "6a8202af9b81372cc029d3b1",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:37:05.699Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb853993216f0336ad6ee",
+      "year": 2026,
+      "month": 9,
+      "week": 1,
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a84ded9aae31e8cc6f5a572",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T10:37:07.684Z",
+      "updatedAt": "2026-10-12T10:38:14.515Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc68d993216f0336ad6ef",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da84",
+      "lecturer": "6a68d3723893edc0fc738cb6",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:37:49.959Z",
+      "updatedAt": "2026-11-16T20:21:01.607Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc68f993216f0336ad6f0",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a84ded9aae31e8cc6f5a572",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:37:51.656Z",
+      "updatedAt": "2026-10-12T11:39:18.102Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc691993216f0336ad6f1",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:37:53.355Z",
+      "updatedAt": "2026-10-12T11:39:18.102Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc693993216f0336ad6f2",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a8208c4cae10cd7502c29a4",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:37:55.051Z",
+      "updatedAt": "2026-10-12T11:39:18.102Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc694993216f0336ad6f3",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a68d3723893edc0fc738ca9",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:37:56.833Z",
+      "updatedAt": "2026-10-12T11:39:18.102Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc696993216f0336ad6f4",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7050",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738ca6",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:37:58.537Z",
+      "updatedAt": "2026-10-12T11:39:18.102Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc698993216f0336ad6f5",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7050",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a68d3723893edc0fc738cb4",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:38:00.244Z",
+      "updatedAt": "2026-11-20T11:46:53.466Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc69a993216f0336ad6f6",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7051",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:38:02.253Z",
+      "updatedAt": "2026-10-12T11:54:43.751Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc69d993216f0336ad6f7",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:38:05.419Z",
+      "updatedAt": "2026-10-12T11:39:18.102Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc69f993216f0336ad6f8",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cb3",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:38:07.679Z",
+      "updatedAt": "2026-10-12T11:39:18.102Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accc6a1993216f0336ad6f9",
+      "year": 2026,
+      "month": 11,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a8211fdcae10cd7502c29a5",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T11:38:09.665Z",
+      "updatedAt": "2026-10-12T11:39:18.102Z",
+      "__v": 0
+    },
+    {
+      "_id": "6acd30f2993216f0336ad6fb",
+      "year": 2026,
+      "month": 9,
+      "week": 4,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T19:11:46.169Z",
+      "updatedAt": "2026-10-12T19:11:46.169Z",
+      "__v": 0
+    },
+    {
+      "_id": "6acd30f4993216f0336ad6fc",
+      "year": 2026,
+      "month": 9,
+      "week": 4,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T19:11:48.405Z",
+      "updatedAt": "2026-10-12T19:11:48.405Z",
+      "__v": 0
+    },
+    {
+      "_id": "6acd30f6993216f0336ad6fd",
+      "year": 2026,
+      "month": 9,
+      "week": 4,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-12T19:11:50.078Z",
+      "updatedAt": "2026-10-12T19:11:50.078Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c2f3993216f0336ad6fe",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d7055",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da86",
+      "lecturer": "6a68d3723893edc0fc738cb8",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:31.071Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c2f4993216f0336ad6ff",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d7055",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "CANCELLED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:32.767Z",
+      "updatedAt": "2026-11-16T19:28:49.041Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c2f6993216f0336ad700",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d7056",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a8211fdcae10cd7502c29a5",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:34.734Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c2f8993216f0336ad701",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704f",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:36.430Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c2fa993216f0336ad702",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704f",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:38.396Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c2fc993216f0336ad703",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738ca6",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:40.369Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c2fe993216f0336ad704",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cb3",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:42.337Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c300993216f0336ad705",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a81e0029b81372cc029d3b0",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:44.037Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c302993216f0336ad706",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:46.852Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c305993216f0336ad707",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8e",
+      "lecturer": "6a8202af9b81372cc029d3b1",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:49.391Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c307993216f0336ad708",
+      "year": 2026,
+      "month": 11,
+      "week": 1,
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a84ded9aae31e8cc6f5a572",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:11:51.081Z",
+      "updatedAt": "2026-10-15T12:13:09.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c466993216f0336ad709",
+      "year": 2026,
+      "month": 11,
+      "week": 3,
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:17:42.998Z",
+      "updatedAt": "2026-10-15T12:17:42.998Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c469993216f0336ad70a",
+      "year": 2026,
+      "month": 11,
+      "week": 3,
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:17:45.244Z",
+      "updatedAt": "2026-10-15T12:20:38.254Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0c46a993216f0336ad70b",
+      "year": 2026,
+      "month": 11,
+      "week": 3,
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T12:17:46.935Z",
+      "updatedAt": "2026-10-15T12:17:46.935Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0f2e2993216f0336ad71e",
+      "year": 2026,
+      "month": 10,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7053",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T15:36:02.473Z",
+      "updatedAt": "2026-10-15T15:36:02.473Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0f2e4993216f0336ad720",
+      "year": 2026,
+      "month": 10,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7053",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-10-15T15:36:04.438Z",
+      "updatedAt": "2026-10-15T15:36:04.438Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb65f69b9d4c031c5b5981",
+      "year": 2026,
+      "month": 11,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:22:14.329Z",
+      "updatedAt": "2026-11-16T20:22:14.329Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb65f79b9d4c031c5b5983",
+      "year": 2026,
+      "month": 11,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da9a",
+      "lecturer": "6a84ded9aae31e8cc6f5a572",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:22:15.579Z",
+      "updatedAt": "2026-11-16T20:22:15.579Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb65f99b9d4c031c5b5984",
+      "year": 2026,
+      "month": 11,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7053",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:22:17.038Z",
+      "updatedAt": "2026-11-16T20:22:17.038Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb65fa9b9d4c031c5b5985",
+      "year": 2026,
+      "month": 11,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7053",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:22:18.259Z",
+      "updatedAt": "2026-11-16T20:22:18.259Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb65fb9b9d4c031c5b5986",
+      "year": 2026,
+      "month": 11,
+      "week": 5,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738ca6",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:22:19.894Z",
+      "updatedAt": "2026-11-16T20:22:19.894Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb65fd9b9d4c031c5b5987",
+      "year": 2026,
+      "month": 11,
+      "week": 5,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cb3",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:22:21.531Z",
+      "updatedAt": "2026-11-16T20:22:21.531Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb65fe9b9d4c031c5b5988",
+      "year": 2026,
+      "month": 11,
+      "week": 5,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a8211fdcae10cd7502c29a5",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:22:22.981Z",
+      "updatedAt": "2026-11-16T20:22:22.981Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb663d9b9d4c031c5b598a",
+      "year": 2026,
+      "month": 12,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "CANCELLED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:23:25.365Z",
+      "updatedAt": "2026-12-22T18:55:20.637Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb663e9b9d4c031c5b598c",
+      "year": 2026,
+      "month": 12,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da9a",
+      "lecturer": "6a68d3723893edc0fc738ca8",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:23:26.607Z",
+      "updatedAt": "2026-11-16T22:27:41.900Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb66409b9d4c031c5b598d",
+      "year": 2026,
+      "month": 12,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7053",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:23:28.040Z",
+      "updatedAt": "2026-11-16T20:23:28.040Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb66419b9d4c031c5b598e",
+      "year": 2026,
+      "month": 12,
+      "week": 5,
+      "branch": "6a68df649b8a798e349d7053",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:23:29.307Z",
+      "updatedAt": "2026-11-16T20:23:29.307Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb66429b9d4c031c5b598f",
+      "year": 2026,
+      "month": 12,
+      "week": 5,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:23:30.995Z",
+      "updatedAt": "2026-11-16T22:28:01.804Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb66449b9d4c031c5b5990",
+      "year": 2026,
+      "month": 12,
+      "week": 5,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a68d3723893edc0fc738cb3",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:23:32.647Z",
+      "updatedAt": "2026-11-16T20:23:32.647Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb66469b9d4c031c5b5991",
+      "year": 2026,
+      "month": 12,
+      "week": 5,
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a8211fdcae10cd7502c29a5",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T20:23:34.085Z",
+      "updatedAt": "2026-11-16T20:23:34.085Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb83152daa2d1b5cfd25a5",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a68d3723893edc0fc738cac",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:29.362Z",
+      "updatedAt": "2026-11-16T22:29:11.292Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb83162daa2d1b5cfd25a7",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8d",
+      "lecturer": "6a8208c4cae10cd7502c29a4",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:30.665Z",
+      "updatedAt": "2026-11-16T22:29:11.292Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb83172daa2d1b5cfd25a9",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da9a",
+      "lecturer": "6a84dde1aae31e8cc6f5a570",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:31.963Z",
+      "updatedAt": "2026-11-16T22:29:11.292Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb83192daa2d1b5cfd25ab",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7050",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738cad",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:33.691Z",
+      "updatedAt": "2026-11-16T22:29:11.292Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb831a2daa2d1b5cfd25ac",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7050",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da99",
+      "lecturer": "6a68d3723893edc0fc738cb4",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:34.991Z",
+      "updatedAt": "2026-11-16T22:29:11.292Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb831c2daa2d1b5cfd25ae",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a68df649b8a798e349d7051",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da82",
+      "lecturer": "6a68d3723893edc0fc738ca9",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:36.717Z",
+      "updatedAt": "2026-11-16T22:29:11.292Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb831e2daa2d1b5cfd25b0",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "CERTIFICATE",
+      "course": "6a2869633f6b211fa860da81",
+      "lecturer": "6a84de4eaae31e8cc6f5a571",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:38.228Z",
+      "updatedAt": "2026-11-16T22:29:11.292Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb831f2daa2d1b5cfd25b2",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "ASSOCIATE",
+      "course": "6a2869633f6b211fa860da8e",
+      "lecturer": "6a68d3723893edc0fc738ca8",
+      "status": "APPROVED",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:39.955Z",
+      "updatedAt": "2026-11-16T22:29:11.292Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb83212daa2d1b5cfd25b4",
+      "year": 2026,
+      "month": 12,
+      "week": 2,
+      "branch": "6a8231140a82512a79867717",
+      "level": "DIPLOMA",
+      "course": "6a2869633f6b211fa860da9a",
+      "lecturer": "6a84ded9aae31e8cc6f5a572",
+      "status": "DRAFT",
+      "source": "AUTO",
+      "createdAt": "2026-11-16T22:26:41.497Z",
+      "updatedAt": "2026-11-16T22:29:27.646Z",
+      "__v": 0
+    }
+  ],
+  "progress": [
+    {
+      "_id": "6a9dc4e3993216f0336ad6b4",
+      "branch": "6a68df649b8a798e349d7056",
+      "level": "CERTIFICATE",
+      "completedCourses": [],
+      "createdAt": "2026-09-06T19:54:11.796Z",
+      "updatedAt": "2026-09-06T19:54:11.796Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a9dc4e4993216f0336ad6b5",
+      "branch": "6a68df649b8a798e349d7056",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-09-06T19:54:12.667Z",
+      "updatedAt": "2026-09-06T19:54:12.667Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a9dc4e5993216f0336ad6b6",
+      "branch": "6a68df649b8a798e349d7056",
+      "level": "DIPLOMA",
+      "completedCourses": [],
+      "createdAt": "2026-09-06T19:54:13.519Z",
+      "updatedAt": "2026-09-06T19:54:13.519Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a9dc505993216f0336ad6b7",
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "CERTIFICATE",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da81",
+          "completedDate": "2026-10-15T12:27:50.738Z",
+          "lecturer": "6a84de4eaae31e8cc6f5a571",
+          "schedule": "6ac3bb70993216f0336ad6c9",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6c6993216f0336ad70e"
+        }
+      ],
+      "createdAt": "2026-09-06T19:54:45.850Z",
+      "updatedAt": "2026-10-15T12:27:50.739Z",
+      "__v": 1
+    },
+    {
+      "_id": "6a9dc506993216f0336ad6b8",
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-09-06T19:54:46.706Z",
+      "updatedAt": "2026-09-06T19:54:46.706Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a9dc507993216f0336ad6b9",
+      "branch": "6a68df649b8a798e349d7054",
+      "level": "DIPLOMA",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da99",
+          "completedDate": "2026-10-15T12:27:51.581Z",
+          "lecturer": "6a84ded9aae31e8cc6f5a572",
+          "schedule": "6ac3bb72993216f0336ad6ca",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6c7993216f0336ad70f"
+        }
+      ],
+      "createdAt": "2026-09-06T19:54:47.558Z",
+      "updatedAt": "2026-10-15T12:27:51.581Z",
+      "__v": 1
+    },
+    {
+      "_id": "6aa172bf993216f0336ad6ba",
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "CERTIFICATE",
+      "completedCourses": [],
+      "createdAt": "2026-09-09T14:52:47.413Z",
+      "updatedAt": "2026-09-09T14:52:47.413Z",
+      "__v": 0
+    },
+    {
+      "_id": "6aa172c0993216f0336ad6bb",
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-09-09T14:52:48.264Z",
+      "updatedAt": "2026-09-09T14:52:48.264Z",
+      "__v": 0
+    },
+    {
+      "_id": "6aa172c1993216f0336ad6bc",
+      "branch": "6a68df649b8a798e349d704e",
+      "level": "DIPLOMA",
+      "completedCourses": [],
+      "createdAt": "2026-09-09T14:52:49.106Z",
+      "updatedAt": "2026-09-09T14:52:49.106Z",
+      "__v": 0
+    },
+    {
+      "_id": "6aacf73d993216f0336ad6bd",
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "CERTIFICATE",
+      "completedCourses": [],
+      "createdAt": "2026-09-18T08:33:01.197Z",
+      "updatedAt": "2026-09-18T08:33:01.197Z",
+      "__v": 0
+    },
+    {
+      "_id": "6aacf73f993216f0336ad6bf",
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-09-18T08:33:03.363Z",
+      "updatedAt": "2026-09-18T08:33:03.363Z",
+      "__v": 0
+    },
+    {
+      "_id": "6aacf741993216f0336ad6c1",
+      "branch": "6a68df649b8a798e349d7052",
+      "level": "DIPLOMA",
+      "completedCourses": [],
+      "createdAt": "2026-09-18T08:33:05.771Z",
+      "updatedAt": "2026-09-18T08:33:05.771Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb6a993216f0336ad6c3",
+      "branch": "6a68df649b8a798e349d7050",
+      "level": "CERTIFICATE",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da81",
+          "completedDate": "2026-10-15T12:27:49.045Z",
+          "lecturer": "6a68d3723893edc0fc738ca6",
+          "schedule": "6ac3bb6b993216f0336ad6c4",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6c5993216f0336ad70c"
+        }
+      ],
+      "createdAt": "2026-10-05T14:59:54.144Z",
+      "updatedAt": "2026-10-15T12:27:49.047Z",
+      "__v": 1
+    },
+    {
+      "_id": "6ac3bb6c993216f0336ad6c5",
+      "branch": "6a68df649b8a798e349d7050",
+      "level": "DIPLOMA",
+      "completedCourses": [],
+      "createdAt": "2026-10-05T14:59:56.033Z",
+      "updatedAt": "2026-10-05T14:59:56.033Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac3bb6d993216f0336ad6c7",
+      "branch": "6a68df649b8a798e349d7051",
+      "level": "CERTIFICATE",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da81",
+          "completedDate": "2026-10-15T12:27:49.892Z",
+          "lecturer": "6a84dde1aae31e8cc6f5a570",
+          "schedule": "6ac3bb6f993216f0336ad6c8",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6c5993216f0336ad70d"
+        }
+      ],
+      "createdAt": "2026-10-05T14:59:57.913Z",
+      "updatedAt": "2026-10-15T12:27:49.893Z",
+      "__v": 1
+    },
+    {
+      "_id": "6ac3bb73993216f0336ad6cb",
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "CERTIFICATE",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da82",
+          "completedDate": "2026-10-15T12:27:52.428Z",
+          "lecturer": "6a68d3723893edc0fc738ca9",
+          "schedule": "6ac3bb75993216f0336ad6cc",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6c8993216f0336ad710"
+        }
+      ],
+      "createdAt": "2026-10-05T15:00:03.325Z",
+      "updatedAt": "2026-10-15T12:27:52.429Z",
+      "__v": 1
+    },
+    {
+      "_id": "6ac3bb76993216f0336ad6cd",
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "ASSOCIATE",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da90",
+          "completedDate": "2026-10-15T12:27:53.280Z",
+          "lecturer": "6a68d3723893edc0fc738ca7",
+          "schedule": "6ac3bb77993216f0336ad6ce",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6c9993216f0336ad711"
+        }
+      ],
+      "createdAt": "2026-10-05T15:00:06.010Z",
+      "updatedAt": "2026-10-15T12:27:53.280Z",
+      "__v": 1
+    },
+    {
+      "_id": "6ac3bb77993216f0336ad6cf",
+      "branch": "6a68df649b8a798e349d7057",
+      "level": "DIPLOMA",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da99",
+          "completedDate": "2026-10-15T12:27:54.121Z",
+          "lecturer": "6a81e0029b81372cc029d3b0",
+          "schedule": "6ac3bb78993216f0336ad6d0",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6ca993216f0336ad712"
+        }
+      ],
+      "createdAt": "2026-10-05T15:00:07.895Z",
+      "updatedAt": "2026-10-15T12:27:54.123Z",
+      "__v": 1
+    },
+    {
+      "_id": "6ac3bb79993216f0336ad6d1",
+      "branch": "6a8231140a82512a79867717",
+      "level": "CERTIFICATE",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da82",
+          "completedDate": "2026-10-15T12:27:54.963Z",
+          "lecturer": "6a68d3723893edc0fc738cad",
+          "schedule": "6ac3bb7c993216f0336ad6d2",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6ca993216f0336ad713"
+        }
+      ],
+      "createdAt": "2026-10-05T15:00:09.785Z",
+      "updatedAt": "2026-10-15T12:27:54.964Z",
+      "__v": 1
+    },
+    {
+      "_id": "6ac3bb7c993216f0336ad6d3",
+      "branch": "6a8231140a82512a79867717",
+      "level": "ASSOCIATE",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da8d",
+          "completedDate": "2026-10-15T12:27:55.806Z",
+          "lecturer": "6a68d3723893edc0fc738cb3",
+          "schedule": "6ac3bb7e993216f0336ad6d4",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6cb993216f0336ad714"
+        }
+      ],
+      "createdAt": "2026-10-05T15:00:12.989Z",
+      "updatedAt": "2026-10-15T12:27:55.807Z",
+      "__v": 1
+    },
+    {
+      "_id": "6ac3bb7f993216f0336ad6d5",
+      "branch": "6a8231140a82512a79867717",
+      "level": "DIPLOMA",
+      "completedCourses": [
+        {
+          "course": "6a2869633f6b211fa860da99",
+          "completedDate": "2026-10-15T12:27:56.647Z",
+          "lecturer": "6a8211fdcae10cd7502c29a5",
+          "schedule": "6ac3bb80993216f0336ad6d6",
+          "manuallyCompleted": false,
+          "notes": "",
+          "_id": "6ad0c6cc993216f0336ad715"
+        }
+      ],
+      "createdAt": "2026-10-05T15:00:15.411Z",
+      "updatedAt": "2026-10-15T12:27:56.648Z",
+      "__v": 1
+    },
+    {
+      "_id": "6ac74925993216f0336ad6d7",
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "CERTIFICATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-08T07:41:25.845Z",
+      "updatedAt": "2026-10-08T07:41:25.845Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac74927993216f0336ad6d9",
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-08T07:41:27.846Z",
+      "updatedAt": "2026-10-08T07:41:27.846Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ac7492a993216f0336ad6db",
+      "branch": "6a84c6405108de205ecdc948",
+      "level": "DIPLOMA",
+      "completedCourses": [],
+      "createdAt": "2026-10-08T07:41:30.385Z",
+      "updatedAt": "2026-10-08T07:41:30.385Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb83c993216f0336ad6dd",
+      "branch": "6a68df649b8a798e349d7055",
+      "level": "CERTIFICATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-12T10:36:44.589Z",
+      "updatedAt": "2026-10-12T10:36:44.589Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb83e993216f0336ad6df",
+      "branch": "6a68df649b8a798e349d7055",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-12T10:36:46.597Z",
+      "updatedAt": "2026-10-12T10:36:46.597Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb842993216f0336ad6e2",
+      "branch": "6a68df649b8a798e349d704f",
+      "level": "CERTIFICATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-12T10:36:50.655Z",
+      "updatedAt": "2026-10-12T10:36:50.655Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb844993216f0336ad6e4",
+      "branch": "6a68df649b8a798e349d704f",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-12T10:36:52.643Z",
+      "updatedAt": "2026-10-12T10:36:52.643Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb84c993216f0336ad6e9",
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "CERTIFICATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-12T10:37:00.581Z",
+      "updatedAt": "2026-10-12T10:37:00.581Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb84f993216f0336ad6eb",
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-12T10:37:03.711Z",
+      "updatedAt": "2026-10-12T10:37:03.711Z",
+      "__v": 0
+    },
+    {
+      "_id": "6accb852993216f0336ad6ed",
+      "branch": "6a7e96d49b81372cc029d3ac",
+      "level": "DIPLOMA",
+      "completedCourses": [],
+      "createdAt": "2026-10-12T10:37:06.546Z",
+      "updatedAt": "2026-10-12T10:37:06.546Z",
+      "__v": 0
+    },
+    {
+      "_id": "6acd3091993216f0336ad6fa",
+      "branch": "6a68df649b8a798e349d7055",
+      "level": "DIPLOMA",
+      "completedCourses": [],
+      "createdAt": "2026-10-12T19:10:09.177Z",
+      "updatedAt": "2026-10-12T19:10:09.177Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0f2e1993216f0336ad71d",
+      "branch": "6a68df649b8a798e349d7053",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-15T15:36:01.054Z",
+      "updatedAt": "2026-10-15T15:36:01.054Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ad0f2e3993216f0336ad71f",
+      "branch": "6a68df649b8a798e349d7053",
+      "level": "CERTIFICATE",
+      "completedCourses": [],
+      "createdAt": "2026-10-15T15:36:03.316Z",
+      "updatedAt": "2026-10-15T15:36:03.316Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb54ee1d87c3907faaf553",
+      "branch": "6a68df649b8a798e349d7051",
+      "level": "ASSOCIATE",
+      "completedCourses": [],
+      "createdAt": "2026-11-16T19:09:34.504Z",
+      "updatedAt": "2026-11-16T19:09:34.504Z",
+      "__v": 0
+    },
+    {
+      "_id": "6afb54ee1d87c3907faaf554",
+      "branch": "6a68df649b8a798e349d7051",
+      "level": "DIPLOMA",
+      "completedCourses": [],
+      "createdAt": "2026-11-16T19:09:34.865Z",
+      "updatedAt": "2026-11-16T19:09:34.865Z",
+      "__v": 0
+    }
+  ]
+}

@@ -12,6 +12,7 @@ import Reports from "./pages/Reports";
 import Login from "./pages/Login";
 import ForgotPassword from "./pages/ForgotPassword";
 import ResetPassword from "./pages/ResetPassword";
+import Settings from "./pages/Settings";
 
 import ProtectedRoute from "./components/ProtectedRoute";
 
@@ -42,6 +43,7 @@ export default function App() {
           <Route path="courses" element={<Courses />} />
           <Route path="progress" element={<Progress />} />
           <Route path="reports" element={<Reports />} />
+          <Route path="settings" element={<Settings />} />
         </Route>
       </Routes>
     </BrowserRouter>

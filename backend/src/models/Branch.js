@@ -21,6 +21,8 @@ const branchSchema = new mongoose.Schema(
       default: null,
     },
 
+    workspaceCenterId: { type: String, default: null, trim: true },
+
     week: {
       type: Number,
       required: true,

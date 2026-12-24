@@ -13,6 +13,7 @@ import notificationRoutes from "./routes/notificationRoutes.js";
 import authRoutes from "./routes/authRoutes.js";
 import protect from "./middleware/authMiddleware.js";
 import integrationRoutes from "./routes/integrationRoutes.js";
+import userRoutes from "./routes/userRoutes.js";
 
 const app = express();
 
@@ -27,6 +28,7 @@ app.use("/api/progress", protect, progressRoutes);
 app.use("/api/schedule", protect, scheduleRoutes);
 app.use("/api/pending-assignments", protect, pendingAssignmentRoutes);
 app.use("/api/auth", authRoutes);
+app.use("/api/users", userRoutes);
 
 app.use("/api/sms", protect, smsRoutes);
 app.use("/api/notifications", protect, notificationRoutes);

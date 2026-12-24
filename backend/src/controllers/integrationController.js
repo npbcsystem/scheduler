@@ -1,21 +1,34 @@
 
-import Schedule from "../models/Schedule.js";
+import { formatIntegrationSchedule, historyQuery, populatedSchedules } from "../services/integrationScheduleService.js";
 import Lecturer from "../models/Lecturer.js";
 
 export const getIntegrationLecturers = async (_req, res) => {
   try {
     const records = await Lecturer.find()
-      .select("name email phone courses preferredRegions secondaryRegions active maxAssignmentsPerMonth")
+      .select("name email phone courses preferredRegions secondaryRegions active maxAssignmentsPerMonth updatedAt")
       .populate("courses", "name code level")
       .sort({ name: 1, _id: 1 });
 
-    const lecturers = records.map((lecturer) => ({
+    const phoneCounts = new Map();
+    for (const lecturer of records) {
+      const phone = (lecturer.phone || "").replace(/\D/g, "").replace(/^254/, "0");
+      if (phone) phoneCounts.set(phone, (phoneCounts.get(phone) || 0) + 1);
+    }
+    const lecturers = records.map((lecturer) => {
+      const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lecturer.email || "");
+      const phone = (lecturer.phone || "").replace(/\D/g, "").replace(/^254/, "0");
+      const dataIssues = [];
+      if (!validEmail) dataIssues.push(lecturer.email ? "INVALID_EMAIL" : "MISSING_EMAIL");
+      if (phone && phoneCounts.get(phone) > 1) dataIssues.push("SHARED_PHONE");
+      return {
       id: String(lecturer._id),
       name: lecturer.name,
-      email: lecturer.email || null,
+      email: validEmail ? lecturer.email : null,
       phone: lecturer.phone || null,
       active: lecturer.active,
-      courses: lecturer.courses.map((course) => ({
+      updatedAt: lecturer.updatedAt || null,
+      dataIssues,
+      courses: lecturer.courses.filter(Boolean).map((course) => ({
         id: String(course._id),
         name: course.name,
         code: course.code || null,
@@ -24,7 +37,8 @@ export const getIntegrationLecturers = async (_req, res) => {
       preferredRegions: lecturer.preferredRegions,
       secondaryRegions: lecturer.secondaryRegions,
       maxAssignmentsPerMonth: lecturer.maxAssignmentsPerMonth,
-    }));
+      };
+    });
 
     res.json({ success: true, totalLecturers: lecturers.length, lecturers });
   } catch (error) {
@@ -100,7 +114,7 @@ export const getCurrentAndNextSchedules = async (req, res) => {
       },
     ];
 
-    const schedules = await Schedule.find({
+    const schedules = await populatedSchedules({
       status: "APPROVED",
       $or: periods.map((period) => ({
         year: period.year,
@@ -108,9 +122,6 @@ export const getCurrentAndNextSchedules = async (req, res) => {
         week: period.week,
       })),
     })
-      .populate("branch", "name region coordinatorName coordinatorPhone")
-      .populate("course", "name code level programme")
-      .populate("lecturer", "name phone email")
       .sort({ year: 1, month: 1, week: 1 });
 
     const formattedSchedules = schedules.map((schedule) => {
@@ -121,34 +132,7 @@ export const getCurrentAndNextSchedules = async (req, res) => {
           item.week === schedule.week
       );
 
-      return {
-        branch: schedule.branch?.name || null,
-        region: schedule.branch?.region || null,
-
-        course: schedule.course?.name || null,
-        courseCode: schedule.course?.code || null,
-
-        trainer: schedule.lecturer?.name || null,
-        trainerPhone: schedule.lecturer?.phone || null,
-
-        week: schedule.week,
-        weekLabel: `Week ${schedule.week}`,
-        weekType: period?.type || null,
-
-        date: period?.date || null,
-
-        startTime: "08:00",
-        endTime: "16:00",
-
-        mode: "PHYSICAL",
-
-        level: schedule.level,
-
-        coordinator: schedule.branch?.coordinatorName || null,
-        coordinatorPhone: schedule.branch?.coordinatorPhone || null,
-
-        status: schedule.status,
-      };
+      return formatIntegrationSchedule(schedule, period);
     });
 
     res.json({
@@ -171,5 +155,27 @@ export const getCurrentAndNextSchedules = async (req, res) => {
       success: false,
       message: "Unable to retrieve schedules.",
     });
+  }
+};
+
+export const getScheduleHistory = async (req, res) => {
+  let parsed;
+  try { parsed = historyQuery(req.query); }
+  catch (error) { return res.status(400).json({ success: false, message: error.message }); }
+  try {
+    const records = await populatedSchedules(parsed.filter).sort({ _id: 1 }).limit(parsed.limit + 1);
+    const hasMore = records.length > parsed.limit;
+    const page = records.slice(0, parsed.limit);
+    res.json({
+      success: true, timezone: "Africa/Nairobi",
+      totalSchedules: page.length,
+      schedules: page.map((schedule) => formatIntegrationSchedule(schedule)),
+      updatedUntil: parsed.until.toISOString(),
+      hasMore,
+      nextAfterId: hasMore ? String(page[page.length - 1]._id) : null,
+    });
+  } catch (error) {
+    console.error("INTEGRATION HISTORY ERROR:", error);
+    res.status(500).json({ success: false, message: "Unable to retrieve schedule history." });
   }
 };

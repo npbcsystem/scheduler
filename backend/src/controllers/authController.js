@@ -57,6 +57,9 @@ export const login = async (req, res) => {
 
     const token = generateToken(user);
 
+    const now = new Date();
+    await User.updateOne({ _id: user._id }, { $set: { lastLoginAt: now, lastSeenAt: now } });
+
     res.json({
       token,
       user: {

@@ -306,7 +306,7 @@ export default function Schedules() {
   return (
     <Container disableGutters maxWidth="xl">
       <Box sx={{ mb: 3 }}>
-        <PageHeader title="Schedules" description="Review assignments, approve teaching weeks, and record completed classes." />
+        <PageHeader title="Schedules" count={loading || error ? undefined : filteredSchedules.length} description="Review assignments, approve teaching weeks, and record completed classes." />
       </Box>
 
       {/* --------------------------------------------------

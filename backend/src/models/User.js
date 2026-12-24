@@ -33,7 +33,7 @@ const userSchema = new mongoose.Schema(
 
     role: {
       type: String,
-      enum: ["ADMIN", "STAFF", "VIEWER"],
+      enum: ["SUPER_ADMIN", "ADMIN", "STAFF", "VIEWER"],
       default: "STAFF",
     },
 
@@ -41,6 +41,9 @@ const userSchema = new mongoose.Schema(
       type: Boolean,
       default: true,
     },
+
+    lastLoginAt: { type: Date, default: null },
+    lastSeenAt: { type: Date, default: null },
   },
   {
     timestamps: true,

@@ -3,7 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import {
   Accordion, AccordionDetails, AccordionSummary, Alert, Box, Button, Checkbox,
   Chip, CircularProgress, FormControl, LinearProgress, MenuItem, Paper, Select,
-  Stack, Typography,
+  Stack, Typography, FormControlLabel, Switch,
 } from "@mui/material";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import SchoolOutlinedIcon from "@mui/icons-material/SchoolOutlined";
@@ -12,7 +12,7 @@ import { getBranchProgress, removeCompletedCourses } from "../services/progressS
 import ManualProgressDialog from "../components/dialogs/ManualProgressDialog";
 import PageHeader from "../components/layout/PageHeader";
 
-function CourseList({ title, entries, selected, onToggle, actions, empty }) {
+function CourseList({ title, entries, selected, onToggle, actions, empty, editable }) {
   return (
     <Box sx={{ minWidth: 0, border: "1px solid", borderColor: "divider", borderRadius: 2.5, overflow: "hidden" }}>
       <Stack spacing={1} sx={{ px: 2, py: 1.5, bgcolor: "action.hover" }}>
@@ -39,7 +39,7 @@ function CourseList({ title, entries, selected, onToggle, actions, empty }) {
             <Checkbox
               size="small"
               checked={checked}
-              disabled={!course}
+              disabled={!course || !editable}
               onChange={() => onToggle(course._id)}
               slotProps={{ input: { "aria-label": course ? `Select ${course.code || course.name}` : "Unavailable course" } }}
             />
@@ -104,11 +104,19 @@ export default function Progress() {
   const [saving, setSaving] = useState(false);
   const [dialog, setDialog] = useState(null);
   const [selection, setSelection] = useState({});
+  const [editingCenter, setEditingCenter] = useState(null);
 
   const selectedCenter = centers?.find((center) => center._id === searchParams.get("center")) ?? centers?.[0];
   const centerId = selectedCenter?._id;
   const currentResult = result?.centerId === centerId && result?.revision === revision ? result : null;
   const progress = currentResult?.data;
+  const editingEnabled = Boolean(centerId) && editingCenter === centerId;
+
+  useEffect(() => {
+    setEditingCenter(null);
+    setSelection({});
+    setDialog(null);
+  }, [centerId]);
 
   useEffect(() => {
     let cancelled = false;
@@ -130,10 +138,12 @@ export default function Progress() {
   }, [centerId, revision]);
 
   function setSelected(key, ids) {
+    if (!editingEnabled) return;
     setSelection((previous) => ({ ...previous, [key]: ids }));
   }
 
   function toggleSelected(key, courseId) {
+    if (!editingEnabled || saving) return;
     setSelection((previous) => {
       const ids = previous[key] ?? [];
       return {
@@ -144,6 +154,7 @@ export default function Progress() {
   }
 
   async function undoCompleted(progressId, key, ids) {
+    if (!editingEnabled || saving) return;
     if (!window.confirm(`Undo completion for ${ids.length} selected course(s)?`)) return;
     setSaving(true);
     setActionError("");
@@ -174,6 +185,8 @@ export default function Progress() {
               setSearchParams({ center: event.target.value }, { replace: true });
               setSelection({});
               setActionError("");
+              setEditingCenter(null);
+              setDialog(null);
             }}
           >
             {!centers?.length && <MenuItem value="">Select center</MenuItem>}
@@ -181,6 +194,33 @@ export default function Progress() {
           </Select>
         </FormControl>
       </PageHeader>
+
+      <Paper sx={{ px: { xs: 2, sm: 3 }, py: 2 }}>
+        <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5} sx={{ justifyContent: "space-between", alignItems: { sm: "center" } }}>
+          <Box>
+            <Typography fontWeight={700}>{editingEnabled ? "Progress editing enabled" : "Progress is read only"}</Typography>
+            <Typography variant="body2" color="text.secondary">
+              {editingEnabled ? "You can mark courses complete or undo completion for this center." : "Turn on editing to update this center’s course progress."}
+            </Typography>
+          </Box>
+          <FormControlLabel
+            label="Enable editing"
+            sx={{ flexShrink: 0 }}
+            control={
+              <Switch
+                checked={editingEnabled}
+                disabled={!progress || saving || Boolean(dialog)}
+                onChange={(event) => {
+                  setEditingCenter(event.target.checked ? centerId : null);
+                  setSelection({});
+                  setDialog(null);
+                  setActionError("");
+                }}
+              />
+            }
+          />
+        </Stack>
+      </Paper>
 
       {(centerError || actionError || currentResult?.error) && (
         <Alert severity="error">{centerError || actionError || currentResult.error}</Alert>
@@ -227,9 +267,10 @@ export default function Progress() {
                         title="Remaining courses"
                         entries={remaining.map((course) => ({ course, key: course._id }))}
                         selected={selectedRemaining}
+                        editable={editingEnabled && !saving}
                         onToggle={(id) => toggleSelected(remainingKey, id)}
                         empty={data.total ? "All courses completed." : "No courses are configured for this level."}
-                        actions={remaining.length > 0 && (
+                        actions={editingEnabled && remaining.length > 0 && (
                           <Stack direction="row" sx={{ gap: 1, flexWrap: "wrap" }}>
                             <Button size="small" onClick={() => setSelected(remainingKey, allSelected ? [] : remaining.map((course) => course._id))}>
                               {allSelected ? "Clear selection" : "Select all"}
@@ -237,11 +278,14 @@ export default function Progress() {
                             <Button
                               size="small"
                               variant="contained"
-                              disabled={!selectedRemaining.length || !data.progressId || saving}
-                              onClick={() => setDialog({
-                                progressId: data.progressId,
-                                courses: remaining.filter((course) => selectedRemaining.includes(course._id)),
-                              })}
+                              disabled={!editingEnabled || !selectedRemaining.length || !data.progressId || saving}
+                              onClick={() => {
+                                if (!editingEnabled || saving) return;
+                                setDialog({
+                                  progressId: data.progressId,
+                                  courses: remaining.filter((course) => selectedRemaining.includes(course._id)),
+                                });
+                              }}
                             >
                               Mark complete{selectedRemaining.length > 0 && ` (${selectedRemaining.length})`}
                             </Button>
@@ -252,14 +296,15 @@ export default function Progress() {
                         title="Completed courses"
                         entries={completed.map((item, index) => ({ ...item, key: item._id || index }))}
                         selected={selectedCompleted}
+                        editable={editingEnabled && !saving}
                         onToggle={(id) => toggleSelected(completedKey, id)}
                         empty="No courses completed yet."
-                        actions={selectedCompleted.length > 0 && (
+                        actions={editingEnabled && selectedCompleted.length > 0 && (
                           <Button
                             size="small"
                             color="error"
                             sx={{ alignSelf: "flex-start" }}
-                            disabled={!data.progressId || saving}
+                            disabled={!editingEnabled || !data.progressId || saving}
                             onClick={() => undoCompleted(data.progressId, completedKey, selectedCompleted)}
                           >
                             Undo completion ({selectedCompleted.length})
@@ -276,7 +321,7 @@ export default function Progress() {
       )}
 
       <ManualProgressDialog
-        open={Boolean(dialog)}
+        open={editingEnabled && Boolean(dialog)}
         progressId={dialog?.progressId}
         courses={dialog?.courses ?? []}
         onClose={() => setDialog(null)}

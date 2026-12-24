@@ -211,7 +211,7 @@ const Lecturers = () => {
       {/* ========================================= */}
 
       <Box sx={{ mb: 3 }}>
-        <PageHeader title="Lecturers" description="Manage teaching assignments, regions, and lecturer availability.">
+        <PageHeader title="Lecturers" count={loading || error ? undefined : filteredLecturers.length} description="Manage teaching assignments, regions, and lecturer availability.">
           <Button variant="contained" color="secondary" startIcon={<AddRoundedIcon />} onClick={() => setAddDialogOpen(true)}>
             Add lecturer
           </Button>

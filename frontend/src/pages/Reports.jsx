@@ -158,6 +158,48 @@ export default function Reports() {
             })}
           </Box>
 
+          <Paper component="section" aria-labelledby="almost-complete-heading" sx={{ overflow: "hidden", borderRadius: 3 }}>
+            <Box sx={{ p: { xs: 2, sm: 2.5 } }}>
+              <Typography id="almost-complete-heading" component="h2" variant="h6">Centers almost complete</Typography>
+              <Typography variant="body2" color="text.secondary">
+                Centers with 1–4 classes left in an offered level. Student counts are shown when recorded.
+              </Typography>
+            </Box>
+            <TableContainer>
+              <Table aria-labelledby="almost-complete-heading" sx={{ minWidth: 650 }}>
+                <TableHead>
+                  <TableRow>
+                    <TableCell>Center / level</TableCell>
+                    <TableCell>Completion</TableCell>
+                    <TableCell align="right">Classes left</TableCell>
+                    <TableCell align="right">Students</TableCell>
+                    <TableCell>Remaining classes</TableCell>
+                  </TableRow>
+                </TableHead>
+                <TableBody>
+                  {report.almostComplete.map((item) => (
+                    <TableRow key={`${item.centerId}-${item.level}`}>
+                      <TableCell component="th" scope="row">
+                        <Link component={RouterLink} to={`/progress?center=${encodeURIComponent(item.centerId)}`} underline="hover" fontWeight={700}>
+                          {item.centerName}
+                        </Link>
+                        <Typography variant="caption" display="block" sx={{ textTransform: "capitalize" }}>{item.level.toLowerCase()}</Typography>
+                        {item.active === false && <Typography variant="caption" color="error.main">Inactive</Typography>}
+                      </TableCell>
+                      <TableCell><ClassProgress completed={item.completed} total={item.total} /></TableCell>
+                      <TableCell align="right"><Chip size="small" color={item.remainingCourses.length <= 2 ? "info" : "warning"} label={item.remainingCourses.length} /></TableCell>
+                      <TableCell align="right">{item.students ?? "Not recorded"}</TableCell>
+                      <TableCell>
+                        {item.remainingCourses.map((course) => <Typography key={course._id} variant="body2">{[course.code, course.name].filter(Boolean).join(" · ")}</Typography>)}
+                      </TableCell>
+                    </TableRow>
+                  ))}
+                  {!report.almostComplete.length && <TableRow><TableCell colSpan={5} align="center" sx={{ py: 3 }}>No centers currently have 1–4 classes remaining in a level with recorded completions.</TableCell></TableRow>}
+                </TableBody>
+              </Table>
+            </TableContainer>
+          </Paper>
+
           <Paper component="section" id="center-progress-report" aria-labelledby="center-progress-heading" sx={{ overflow: "hidden", borderRadius: 3 }}>
             <Stack direction="row" spacing={1} sx={{ p: { xs: 2, sm: 2.5 }, alignItems: "center", justifyContent: "space-between" }}>
               <Box>

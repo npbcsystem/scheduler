@@ -7,8 +7,18 @@ const invalidCenterType = (type) =>
 
 const centerTypeError = { message: "Select a valid center type." };
 
+const validStudentCounts = (counts) => counts === undefined || (
+  counts !== null && typeof counts === "object" && !Array.isArray(counts)
+  && Object.entries(counts).every(([level, count]) =>
+    ["CERTIFICATE", "ASSOCIATE", "DIPLOMA"].includes(level)
+    && (count === null || (Number.isSafeInteger(count) && count >= 0)))
+);
+
 export const createBranch = async (req, res) => {
   try {
+    if (!validStudentCounts(req.body.studentCounts)) {
+      return res.status(400).json({ message: "Student counts must be non-negative whole numbers or blank for each academic level." });
+    }
     if (invalidCenterType(req.body.type)) {
       return res.status(400).json(centerTypeError);
     }
@@ -72,8 +82,12 @@ export const updateBranch = async (req, res) => {
       active,
       coordinatorName,
       coordinatorPhone,
+      studentCounts,
     } = req.body;
 
+    if (!validStudentCounts(studentCounts)) {
+      return res.status(400).json({ message: "Student counts must be non-negative whole numbers or blank for each academic level." });
+    }
     if (invalidCenterType(type)) {
       return res.status(400).json(centerTypeError);
     }
@@ -163,6 +177,12 @@ export const updateBranch = async (req, res) => {
 
     if (levels !== undefined) {
       branch.levels = levels;
+    }
+
+    if (studentCounts !== undefined) {
+      for (const [level, count] of Object.entries(studentCounts)) {
+        branch.set(`studentCounts.${level}`, count);
+      }
     }
 
     if (week !== undefined) {

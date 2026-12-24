@@ -2,6 +2,9 @@ import mongoose from "mongoose";
 
 const courseSchema = new mongoose.Schema(
   {
+    programmeId: { type: String, default: null, trim: true },
+    workspaceCourseId: { type: String, default: null, trim: true },
+    workspaceLevelId: { type: String, default: null, trim: true },
     name: {
       type: String,
       required: true

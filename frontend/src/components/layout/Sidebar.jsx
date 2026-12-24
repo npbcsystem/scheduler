@@ -17,6 +17,9 @@ import SchoolIcon from "@mui/icons-material/School";
 import MenuBookIcon from "@mui/icons-material/MenuBook";
 import TimelineIcon from "@mui/icons-material/Timeline";
 import AssessmentIcon from "@mui/icons-material/Assessment";
+import SettingsOutlinedIcon from "@mui/icons-material/SettingsOutlined";
+import { useAuth } from "../../context/AuthContext";
+import { canManageUsers } from "../../services/userService";
 
 import { NavLink, useLocation } from "react-router-dom";
 import { brand } from "../../theme";
@@ -34,6 +37,10 @@ const menuItems = [
 
 export default function Sidebar({ onNavigate }) {
   const { pathname } = useLocation();
+  const { user } = useAuth();
+  const visibleItems = canManageUsers(user)
+    ? [...menuItems, { text: "Settings", path: "/settings", icon: <SettingsOutlinedIcon /> }]
+    : menuItems;
   return (
     <Box
       component="nav"
@@ -68,7 +75,7 @@ export default function Sidebar({ onNavigate }) {
       </Toolbar>
 
       <List sx={{ px: 1.5, flexGrow: 1, overflowY: "auto" }}>
-        {menuItems.map((item) => (
+        {visibleItems.map((item) => (
           <ListItemButton
             key={item.text}
             component={NavLink}

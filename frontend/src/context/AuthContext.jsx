@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState } from "react";
-import { loginUser } from "../services/authService";
+import { loginUser, sendHeartbeat } from "../services/authService";
 
 const AuthContext = createContext(null);
 
@@ -7,6 +7,33 @@ export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [token, setToken] = useState(null);
   const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    if (!token) return;
+    let sending = false;
+    let active = true;
+    const heartbeat = async () => {
+      if (!active || sending || document.visibilityState !== "visible" || !navigator.onLine) return;
+      sending = true;
+      try {
+        await sendHeartbeat();
+      } catch {
+        // A later heartbeat retries when connectivity recovers.
+      } finally {
+        sending = false;
+      }
+    };
+    heartbeat();
+    const interval = setInterval(heartbeat, 60000);
+    document.addEventListener("visibilitychange", heartbeat);
+    window.addEventListener("online", heartbeat);
+    return () => {
+      active = false;
+      clearInterval(interval);
+      document.removeEventListener("visibilitychange", heartbeat);
+      window.removeEventListener("online", heartbeat);
+    };
+  }, [token]);
 
   useEffect(() => {
     const storedToken = localStorage.getItem("npbc_token");

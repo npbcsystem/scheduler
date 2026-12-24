@@ -180,7 +180,7 @@ export default function Courses() {
       {/* Header */}
 
       <Box sx={{ mb: 3 }}>
-        <PageHeader title="Courses" description="Manage the course catalog across academic levels.">
+        <PageHeader title="Courses" count={loading || error ? undefined : filteredCourses.length} description="Manage the course catalog across academic levels.">
           <Button variant="contained" color="secondary" startIcon={<AddIcon />} onClick={() => setAddDialogOpen(true)}>
             Add course
           </Button>

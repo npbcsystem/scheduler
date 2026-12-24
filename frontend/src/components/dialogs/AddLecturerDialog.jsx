@@ -10,6 +10,7 @@ import {
   InputLabel,
   MenuItem,
   Select,
+  FormHelperText,
   Stack,
   TextField,
   useMediaQuery,
@@ -17,7 +18,7 @@ import {
 
 import { createLecturer } from "../../services/lecturerService";
 import { getCourses } from "../../services/courseService";
-import { getBranches } from "../../services/branchService";
+import { kenyaCounties } from "./kenya";
 
 export default function AddLecturerDialog({ open, onClose, onCreated }) {
   const compact = useMediaQuery((theme) => theme.breakpoints.down("sm"));
@@ -41,9 +42,13 @@ export default function AddLecturerDialog({ open, onClose, onCreated }) {
 
   const [saving, setSaving] = useState(false);
 
+  const countyOptions = [...new Set([...kenyaCounties, ...preferredRegions, ...secondaryRegions])]
+    .filter((county) => county !== "ALL").sort();
+
+
+
   const [loadingCourses, setLoadingCourses] = useState(false);
 
-  const [branchLocations, setBranchLocations] = useState([]);
 
   // ---------------------------------------------
   // Load courses
@@ -62,19 +67,6 @@ export default function AddLecturerDialog({ open, onClose, onCreated }) {
     }
   };
 
-  const loadBranchLocations = async () => {
-    try {
-      const branches = await getBranches();
-
-      const locations = [
-        ...new Set(branches.map((branch) => branch.region).filter(Boolean)),
-      ].sort();
-
-      setBranchLocations(locations);
-    } catch (error) {
-      console.error("LOAD BRANCH LOCATIONS ERROR:", error);
-    }
-  };
 
   useEffect(() => {
     if (!open) {
@@ -82,7 +74,6 @@ export default function AddLecturerDialog({ open, onClose, onCreated }) {
     }
 
     loadCourses();
-    loadBranchLocations();
   }, [open]);
 
   const selectedMenuItemSx = {
@@ -232,11 +223,12 @@ export default function AddLecturerDialog({ open, onClose, onCreated }) {
             <Select
               multiple
               value={preferredRegions}
+              sx={{ "& .MuiSelect-select": { whiteSpace: "normal", overflowWrap: "anywhere" } }}
               label="Preferred Regions"
               onChange={(e) => setPreferredRegions(e.target.value)}
               renderValue={(selected) => selected.join(", ")}
             >
-              {branchLocations.map((location) => (
+              {countyOptions.map((location) => (
                 <MenuItem
                   key={location}
                   value={location}
@@ -246,6 +238,7 @@ export default function AddLecturerDialog({ open, onClose, onCreated }) {
                 </MenuItem>
               ))}
             </Select>
+            <FormHelperText>{`Preferred counties: ${preferredRegions.length} selected`}</FormHelperText>
           </FormControl>
 
           {/* Secondary Regions */}
@@ -256,6 +249,7 @@ export default function AddLecturerDialog({ open, onClose, onCreated }) {
             <Select
               multiple
               value={secondaryRegions}
+              sx={{ "& .MuiSelect-select": { whiteSpace: "normal", overflowWrap: "anywhere" } }}
               label="Secondary Regions"
               onChange={(e) => {
                 const value = e.target.value;
@@ -278,7 +272,7 @@ export default function AddLecturerDialog({ open, onClose, onCreated }) {
                 All Counties
               </MenuItem>
 
-              {branchLocations.map((location) => (
+              {countyOptions.map((location) => (
                 <MenuItem
                   key={location}
                   value={location}
@@ -289,6 +283,7 @@ export default function AddLecturerDialog({ open, onClose, onCreated }) {
                 </MenuItem>
               ))}
             </Select>
+            <FormHelperText>{secondaryRegions.includes("ALL") ? "All counties selected" : `Secondary counties: ${secondaryRegions.length} selected`}</FormHelperText>
           </FormControl>
 
           {/* Maximum assignments */}

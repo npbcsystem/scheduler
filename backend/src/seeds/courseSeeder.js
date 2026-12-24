@@ -186,12 +186,12 @@ const courses = [
     level: "DIPLOMA",
   },
   {
-    name: "New Religious Movements",
+    name: "Apologetics",
     code: "DIP011",
     level: "DIPLOMA",
   },
   {
-    name: "Pentecostalism",
+    name: "Introduction to Pentecostalism",
     code: "DIP012",
     level: "DIPLOMA",
   },

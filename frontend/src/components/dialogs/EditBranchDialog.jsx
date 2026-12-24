@@ -17,6 +17,7 @@ import {
 import { updateBranch } from "../../services/branchService";
 import { kenyaCounties } from "./kenya";
 import CenterTypeField from "./CenterTypeField";
+import StudentCountFields from "./StudentCountFields";
 
 export default function EditBranchDialog({ open, onClose, branch, onUpdated }) {
   const [name, setName] = useState("");
@@ -25,6 +26,7 @@ export default function EditBranchDialog({ open, onClose, branch, onUpdated }) {
   const [type, setType] = useState("UNASSIGNED");
 
   const [levels, setLevels] = useState([]);
+  const [studentCounts, setStudentCounts] = useState({});
 
   const [week, setWeek] = useState(1);
 
@@ -49,6 +51,7 @@ export default function EditBranchDialog({ open, onClose, branch, onUpdated }) {
     setType(branch.type ?? "UNASSIGNED");
 
     setLevels(branch.levels || []);
+    setStudentCounts(branch.studentCounts ?? {});
 
     setWeek(branch.week || 1);
 
@@ -57,6 +60,10 @@ export default function EditBranchDialog({ open, onClose, branch, onUpdated }) {
 
   const handleSave = async () => {
     try {
+      if (Object.values(studentCounts).some((count) => count !== null && (!Number.isSafeInteger(count) || count < 0))) {
+        alert('Student counts must be whole numbers of zero or more.');
+        return;
+      }
       setSaving(true);
 
       await updateBranch(branch._id, {
@@ -64,6 +71,7 @@ export default function EditBranchDialog({ open, onClose, branch, onUpdated }) {
         region,
         type: type === "UNASSIGNED" ? null : type,
         levels,
+        studentCounts,
         week,
         active,
 
@@ -194,6 +202,8 @@ export default function EditBranchDialog({ open, onClose, branch, onUpdated }) {
               </MenuItem>
             </Select>
           </FormControl>
+
+          <StudentCountFields levels={levels} value={studentCounts} onChange={setStudentCounts} />
 
           <FormControl fullWidth>
             <InputLabel>Teaching Week</InputLabel>

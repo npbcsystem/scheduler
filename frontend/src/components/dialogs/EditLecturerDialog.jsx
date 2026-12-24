@@ -10,6 +10,7 @@ import {
   InputLabel,
   MenuItem,
   Select,
+  FormHelperText,
   Stack,
   TextField,
   useMediaQuery,
@@ -17,7 +18,7 @@ import {
 
 import { updateLecturer } from "../../services/lecturerService";
 import { getCourses } from "../../services/courseService";
-import { getBranches } from "../../services/branchService";
+import { kenyaCounties } from "./kenya";
 
 const selectedMenuItemSx = {
   "&.Mui-selected": {
@@ -44,7 +45,6 @@ export default function EditLecturerDialog({
   const [courses, setCourses] = useState([]);
   const [selectedCourses, setSelectedCourses] = useState([]);
 
-  const [branchLocations, setBranchLocations] = useState([]);
   const [preferredRegions, setPreferredRegions] = useState([]);
   const [secondaryRegions, setSecondaryRegions] = useState([]);
 
@@ -54,6 +54,11 @@ export default function EditLecturerDialog({
   const [active, setActive] = useState(true);
 
   const [saving, setSaving] = useState(false);
+
+  const countyOptions = [...new Set([...kenyaCounties, ...preferredRegions, ...secondaryRegions])]
+    .filter((county) => county !== "ALL").sort();
+
+
   const [loadingCourses, setLoadingCourses] = useState(false);
 
   // ------------------------------------------------
@@ -75,29 +80,9 @@ export default function EditLecturerDialog({
   };
 
   // ------------------------------------------------
-  // Load branch counties
+  // County selections
   // ------------------------------------------------
 
-  const loadBranchLocations = async () => {
-    try {
-      const branches = await getBranches();
-
-      const locations = [
-        ...new Set(
-          branches
-            .map((branch) => branch.region)
-            .filter(Boolean)
-        ),
-      ].sort();
-
-      setBranchLocations(locations);
-    } catch (error) {
-      console.error(
-        "LOAD BRANCH LOCATIONS ERROR:",
-        error
-      );
-    }
-  };
 
   // ------------------------------------------------
   // Load lecturer data
@@ -109,7 +94,6 @@ export default function EditLecturerDialog({
     }
 
     loadCourses();
-    loadBranchLocations();
 
     setName(lecturer.name || "");
     setPhone(lecturer.phone || "");
@@ -284,6 +268,7 @@ export default function EditLecturerDialog({
             <Select
               multiple
               value={preferredRegions}
+              sx={{ "& .MuiSelect-select": { whiteSpace: "normal", overflowWrap: "anywhere" } }}
               label="Preferred Counties"
               onChange={(e) =>
                 setPreferredRegions(e.target.value)
@@ -292,7 +277,7 @@ export default function EditLecturerDialog({
                 selected.join(", ")
               }
             >
-              {branchLocations.map((location) => (
+              {countyOptions.map((location) => (
                 <MenuItem
                   key={location}
                   value={location}
@@ -302,6 +287,7 @@ export default function EditLecturerDialog({
                 </MenuItem>
               ))}
             </Select>
+            <FormHelperText>{`Preferred counties: ${preferredRegions.length} selected`}</FormHelperText>
           </FormControl>
 
           {/* Secondary Counties */}
@@ -314,6 +300,7 @@ export default function EditLecturerDialog({
             <Select
               multiple
               value={secondaryRegions}
+              sx={{ "& .MuiSelect-select": { whiteSpace: "normal", overflowWrap: "anywhere" } }}
               label="Secondary Counties"
               onChange={(e) => {
                 const value = e.target.value;
@@ -339,7 +326,7 @@ export default function EditLecturerDialog({
                 All Counties
               </MenuItem>
 
-              {branchLocations.map((location) => (
+              {countyOptions.map((location) => (
                 <MenuItem
                   key={location}
                   value={location}
@@ -352,6 +339,7 @@ export default function EditLecturerDialog({
                 </MenuItem>
               ))}
             </Select>
+            <FormHelperText>{secondaryRegions.includes("ALL") ? "All counties selected" : `Secondary counties: ${secondaryRegions.length} selected`}</FormHelperText>
           </FormControl>
 
           {/* Maximum assignments */}

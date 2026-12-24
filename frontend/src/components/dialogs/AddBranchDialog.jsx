@@ -17,12 +17,14 @@ import {
 import { createBranch } from "../../services/branchService";
 import { kenyaCounties } from "./kenya";
 import CenterTypeField from "./CenterTypeField";
+import StudentCountFields from "./StudentCountFields";
 
 export default function AddBranchDialog({ open, onClose, onCreated }) {
   const [name, setName] = useState("");
   const [region, setRegion] = useState("");
   const [type, setType] = useState("UNASSIGNED");
   const [levels, setLevels] = useState([]);
+  const [studentCounts, setStudentCounts] = useState({});
   const [week, setWeek] = useState(1);
   const [active, setActive] = useState(true);
 
@@ -34,6 +36,10 @@ export default function AddBranchDialog({ open, onClose, onCreated }) {
 
   const handleSave = async () => {
     try {
+      if (Object.values(studentCounts).some((count) => count !== null && (!Number.isSafeInteger(count) || count < 0))) {
+        alert('Student counts must be whole numbers of zero or more.');
+        return;
+      }
       setSaving(true);
 
       await createBranch({
@@ -41,6 +47,7 @@ export default function AddBranchDialog({ open, onClose, onCreated }) {
         region,
         type: type === "UNASSIGNED" ? null : type,
         levels,
+        studentCounts,
         week,
         active,
         coordinatorName,
@@ -56,6 +63,7 @@ export default function AddBranchDialog({ open, onClose, onCreated }) {
       setRegion("");
       setType("UNASSIGNED");
       setLevels([]);
+      setStudentCounts({});
       setWeek(1);
       setActive(true);
     } catch (error) {
@@ -170,6 +178,8 @@ export default function AddBranchDialog({ open, onClose, onCreated }) {
               </MenuItem>
             </Select>
           </FormControl>
+
+          <StudentCountFields levels={levels} value={studentCounts} onChange={setStudentCounts} />
 
           <FormControl fullWidth>
             <InputLabel>Teaching Week</InputLabel>

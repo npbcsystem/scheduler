@@ -32,6 +32,7 @@ export function summarizeProgress(branches, courses, progress) {
     progressByBranch.get(branchId).push(record);
   }
   const levelTotals = new Map();
+  const levelProgress = [];
   const counts = Object.fromEntries(Object.keys(centerStatuses).map((status) => [status, 0]));
 
   const rows = branches.map((branch) => {
@@ -47,6 +48,17 @@ export function summarizeProgress(branches, courses, progress) {
           .flatMap((record) => record.completedCourses.map((item) => item.course?._id)),
       );
       const levelCompleted = required.filter((course) => completedIds.has(course._id)).length;
+      levelProgress.push({
+        centerId: branch._id,
+        centerName: branch.name,
+        active: branch.active,
+        region: branch.region,
+        level,
+        completed: levelCompleted,
+        total: required.length,
+        remainingCourses: required.filter((course) => !completedIds.has(course._id)),
+        students: branch.studentCounts?.[level] ?? null,
+      });
       total += required.length;
       completed += levelCompleted;
 
@@ -65,5 +77,7 @@ export function summarizeProgress(branches, courses, progress) {
 
   rows.sort((a, b) => a.remaining - b.remaining || a.name.localeCompare(b.name));
   const levels = [...levelTotals.values()].sort((a, b) => a.level.localeCompare(b.level));
-  return { counts, rows, levels };
+  const almostComplete = levelProgress.filter((item) => item.completed > 0 && item.remainingCourses.length >= 1 && item.remainingCourses.length <= 4)
+    .sort((a, b) => a.remainingCourses.length - b.remainingCourses.length || a.centerName.localeCompare(b.centerName) || a.level.localeCompare(b.level));
+  return { counts, rows, levels, almostComplete };
 }

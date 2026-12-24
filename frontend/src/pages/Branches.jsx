@@ -129,7 +129,7 @@ export default function Branches() {
       {/* ========================================= */}
 
       <Box sx={{ mb: 3 }}>
-        <PageHeader title="Centers" description="Manage teaching locations, academic levels, and teaching weeks.">
+        <PageHeader title="Centers" count={loading || error ? undefined : filteredBranches.length} description="Manage teaching locations, academic levels, and teaching weeks.">
           <Button variant="contained" color="secondary" startIcon={<AddRoundedIcon />} onClick={() => setAddDialogOpen(true)}>
             Add center
           </Button>
@@ -337,9 +337,9 @@ export default function Branches() {
                       {/* Levels */}
 
                       <TableCell>
-                        <Stack direction="row" spacing={0.5} flexWrap="wrap">
+                        <Stack direction="row" useFlexGap sx={{ gap: 0.5, flexWrap: "wrap" }}>
                           {branch.levels?.map((level) => (
-                            <Chip key={level} label={level} size="small" />
+                            <Chip key={level} label={branch.studentCounts?.[level] == null ? level : `${level} · ${branch.studentCounts[level]} students`} size="small" />
                           ))}
                         </Stack>
                       </TableCell>

@@ -44,6 +44,12 @@ const branchSchema = new mongoose.Schema(
       },
     ],
 
+    studentCounts: {
+      CERTIFICATE: { type: Number, default: null, min: 0, validate: { validator: (value) => value == null || Number.isSafeInteger(value), message: "Student count must be a whole number." } },
+      ASSOCIATE: { type: Number, default: null, min: 0, validate: { validator: (value) => value == null || Number.isSafeInteger(value), message: "Student count must be a whole number." } },
+      DIPLOMA: { type: Number, default: null, min: 0, validate: { validator: (value) => value == null || Number.isSafeInteger(value), message: "Student count must be a whole number." } },
+    },
+
     active: {
       type: Boolean,
       default: true,
